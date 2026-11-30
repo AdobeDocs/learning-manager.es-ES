@@ -7,9 +7,9 @@ exl-id: ae9251b6-5326-42c2-881e-2ab3393d9e17
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: ba51f210cd63e074c009aa167173cfee35a44fe1
+source-git-commit: ef9a0b2025b894d8bf1211ab868d6a8e21426570
 workflow-type: tm+mt
-source-wordcount: '40347'
+source-wordcount: '40424'
 ht-degree: 55%
 ---
 # Notas de la versión de Adobe Learning Manager
@@ -20,7 +20,7 @@ ht-degree: 55%
   <tr>
    <td><img src="assets/cp-prime-appicon-88x84.png"></td>
    <td>
-    <p><a href="https://business.adobe.com/es/products/learning-manager/adobe-learning-manager.html">Adobe Learning Manager</a> was launched in August 2015. As part of our continuous improvement efforts to enhance the product, we have been rolling out regular updates. Read on to know the features enhanced/issues fixed in update releases.<br></p></td>
+    <p><a href="https://business.adobe.com/products/learning-manager/adobe-learning-manager.html">Adobe Learning Manager</a> was launched in August 2015. As part of our continuous improvement efforts to enhance the product, we have been rolling out regular updates. Read on to know the features enhanced/issues fixed in update releases.<br></p></td>
   </tr>
  </tbody>
 </table>
@@ -64,6 +64,10 @@ Live Hub ahora admite sesiones de hasta 5000 asistentes, subtítulos opcionales 
 **Servidor de Protocolo de contexto de modelo para el Asistente del alumno:** Los alumnos pueden acceder a Learning Manager desde herramientas que ya utilizan, como ChatGPT, Claude y agentes personalizados, a través de un servidor de Protocolo de contexto de modelo (MCP). Los administradores configuran el servidor en la aplicación Integration Administrator. Proporciona funciones para buscar, enumerar inscripciones, obtener objetos de aprendizaje, obtener perfiles de usuario, responder preguntas sobre contenido de aprendizaje y obtener rutas de aprendizaje personalizadas.
 
 [Más información](/help/migrated/integration-admin/feature-summary/configure-alm-mcp-server.md)
+
+**Compatibilidad con LTI para NRPS:** Adobe Learning Manager ahora lee atributos de alumno personalizados a través del extremo opcional de Names and Role Provisioning Services of Learning Tools Interoperability. También las lee de la solicitud de inicio. Los atributos como país o ciudad se almacenan en campos de perfil agrupables. Los parámetros de inicio necesitan un prefijo necesario para que Adobe Learning Manager los reconozca. Algunos sistemas de aprendizaje, como Moodle, no admiten este punto final. Obtenga más información en la documentación de la integración.
+
+[Más información](/help/migrated/integration-admin/feature-summary/lti-support-for-nrps.md)
 
 **Email Builder para cursos e instancias:** La experiencia completa de Email Builder ahora está disponible para los correos electrónicos de nivel de curso y de instancia. Los administradores definen los diseños y las plantillas de las cuentas, y los autores personalizan los mensajes de correo electrónico de los cursos y las instancias al heredar el diseño y el formato. Una plantilla se vincula al diseño disponible más cercano y se puede desvincular una plantilla para editarla de forma independiente. La configuración de **Banner** y **Firma** se ha movido de la pestaña **Configuración**, que se ha quitado, a **Diseño global**. Si ya está habilitado Email Builder para su cuenta, recibirá estos cambios automáticamente.
 
@@ -320,12 +324,12 @@ Sólo se ve afectada la fila de encabezado; los datos de ubicación subyacentes 
 **El instructor no puede unirse a la clase virtual entre módulos**
 Los instructores no pueden unirse a la clase virtual al intentar entrar en una sala fuera de la hora programada de su módulo de curso asignado.
 
-Adobe Learning Manager utiliza una única clase virtual para todos los módulos de un curso. Cuando un instructor inicia la sala, la sesión se asocia con el módulo vinculado a la URL de combinación de ese instructor. Cualquier solicitud de unión posterior debe coincidir con el módulo activo asociado a la sala. Si otro instructor intenta unirse utilizando el vínculo de unirse de otro módulo mientras otro módulo está activo, se deniega el acceso a la sala. Solo puede haber un módulo activo en la sala compartida a la vez.
+Adobe Learning Manager utiliza una única clase virtual para todos los módulos de un curso. Cuando un instructor inicia la sala, la sesión se asocia con el módulo vinculado a la URL de combinación de ese instructor. Cualquier solicitud de unión posterior debe coincidir con el módulo activo asociado a la sala. Si otro instructor intenta unirse mediante el vínculo de combinación de un módulo diferente mientras otro módulo está activo, se deniega el acceso a la sala. Solo puede haber un módulo activo en la sala compartida a la vez.
 
 Este comportamiento se espera en la versión actual. Las mejoras para permitir que los instructores del curso se unan a la sala, independientemente del módulo activo, están previstas para una futura versión.
 
 **El audio se interrumpe cuando el micrófono y el altavoz difieren en macOS**
-El audio puede interrumpirse intermitentemente o el sonido puede aparecer distorsionado durante una sesión de clase virtual en macOS cuando el micrófono y el altavoz seleccionados son dispositivos diferentes. Este comportamiento puede producirse cuando se utilizan diferentes dispositivos para la entrada y salida de audio, como AirPods para el micrófono y el altavoz integrado para la reproducción. Dado que cada dispositivo introduce su propio retardo de audio, la cancelación de eco es menos eficaz y la supresión de ruido de fondo puede identificar erróneamente partes de la voz como ruido. Esto puede producir breves interrupciones de audio. El problema se nota más cuando la voz del altavoz se captura a un volumen bajo, como cuando el micrófono se coloca más lejos.
+El audio puede interrumpirse intermitentemente o el sonido puede aparecer distorsionado durante una sesión de clase virtual en macOS cuando el micrófono y el altavoz seleccionados son dispositivos diferentes. Este comportamiento puede producirse cuando se utilizan diferentes dispositivos para la entrada y salida de audio, como AirPods para el micrófono y el altavoz integrado para la reproducción. Dado que cada dispositivo introduce su propio retardo de audio, la cancelación de eco es menos eficaz y la supresión de ruido de fondo puede identificar erróneamente partes de la voz como ruido. Esto puede producir breves interrupciones de audio. El problema es más evidente cuando la voz del altavoz se captura a un volumen bajo, como cuando el micrófono se coloca más lejos.
 
 Esta es una limitación de plataforma conocida y no es específica de Adobe Learning Manager. Se ha observado un comportamiento similar en otras aplicaciones de conferencia. No se incluye ninguna corrección en esta versión y el problema se está evaluando para una futura versión.
 
@@ -1070,7 +1074,7 @@ Consulte este [artículo](/help/migrated/learners/feature-summary/fluidic-player
 
 * Se ha corregido un problema por el que los alumnos que habían completado un curso veían una pantalla en blanco al volver a visitarlo después de actualizar el módulo de contenido a una nueva versión.
 
-Además, para obtener detalles sobre los próximos cambios en Adobe Learning Manager, consulta este [artículo](https://experienceleague.adobe.com/es/docs/learning-manager/using/introduction/upcoming-changes-in-adobe-learning-manager).
+Además, para obtener detalles sobre los próximos cambios en Adobe Learning Manager, consulta este [artículo](https://experienceleague.adobe.com/en/docs/learning-manager/using/introduction/upcoming-changes-in-adobe-learning-manager).
 
 +++
 
@@ -2550,7 +2554,7 @@ En esta actualización, un alumno puede cargar activos como prueba de finalizaci
 
 Un alumno puede abrir un certificado externo y cargar activos, como archivos PDF, de texto o de imagen.
 
-Para obtener más información, consulte [***Cargar activos en un certificado externo***](../learners/feature-summary/ipad-android-tablet-users.md#externalcert).**&#x200B;**
+Para obtener más información, consulte [***Cargar activos en un certificado externo***](../learners/feature-summary/ipad-android-tablet-users.md#externalcert).****
 
 ### Problemas solucionados en esta versión {#issuesfixedinthisrelease}
 
@@ -2928,7 +2932,7 @@ Fecha de publicación: 20 de junio de 2019
 
 **Revisión automática de contenido**
 
-Aprendizaje social permite la revisión del contenido publicado por alumnos de dos formas: **Sin revisión** y **Revisión manual**. En esta versión, Adobe Learning Manager mejora Aprendizaje social al proporcionar funciones de revisión automática habilitadas para inteligencia artificial. Una vez que se publica el contenido, este se analiza a fin de identificar si pertenece a la aptitud para la cual se publica. Según la puntuación de confianza que se obtenga, el contenido se publica en vivo o se envía para revisión manual. Para obtener más información, vea *[**&#x200B; Revisión con asistencia automática &#x200B;**](../administrators/feature-summary/social-learning-configurations-as-an-admin.md#autocuration)**.***
+Aprendizaje social permite la revisión del contenido publicado por alumnos de dos formas: **Sin revisión** y **Revisión manual**. En esta versión, Adobe Learning Manager mejora Aprendizaje social al proporcionar funciones de revisión automática habilitadas para inteligencia artificial. Una vez que se publica el contenido, este se analiza a fin de identificar si pertenece a la aptitud para la cual se publica. Según la puntuación de confianza que se obtenga, el contenido se publica en vivo o se envía para revisión manual. Para obtener más información, vea *[** Revisión con asistencia automática **](../administrators/feature-summary/social-learning-configurations-as-an-admin.md#autocuration)**.***
 
 **Asignar aptitud con dominios de aptitudes**
 
@@ -3554,7 +3558,7 @@ Fecha de publicación: 6 de diciembre de 2016.
 
 ### Mejora {#enhancement}
 
-Como parte de esta actualización, Learning Manager proporciona un punto final <!-- [PATCH/users/{id}](<https://learningmanager.adobe.com/docs/Learning>Managerapi/v1/#!/user/patch_users_id) --> para actualizar los usuarios de una aplicación. Puede acceder al punto final de esta API con la función de administrador. Con&#x200B;**&#x200B;**&#x200B;este punto final, puede actualizar la siguiente información de los usuarios de Learning Manager:
+Como parte de esta actualización, Learning Manager proporciona un punto final <!-- [PATCH/users/{id}](<https://learningmanager.adobe.com/docs/Learning>Managerapi/v1/#!/user/patch_users_id) --> para actualizar los usuarios de una aplicación. Puede acceder al punto final de esta API con la función de administrador. Con****este punto final, puede actualizar la siguiente información de los usuarios de Learning Manager:
 
 * Nombre
 * Correo electrónico
@@ -4064,7 +4068,7 @@ La exportación de datos de inscripción solía fallar si se eliminaba uno de lo
 
 **Plantillas de correo electrónico**
 
-* La palabra **socios,** que se utilizaba para hacer referencia a los grupos externos,**&#x200B;** se **&#x200B;**&#x200B;ha eliminado del cuerpo y del título de las plantillas de correo electrónico. Los grupos externos no tienen por qué ser socios necesariamente.\
+* La palabra **socios,** que se utilizaba para hacer referencia a los grupos externos,**** se **** ha eliminado del cuerpo y del título de las plantillas de correo electrónico. Los grupos externos no tienen por qué ser socios necesariamente.\
   **Nota:** Esta plantilla actualizada no aparece si la plantilla predeterminada ya se ha modificado. Para ver la plantilla actualizada, haz clic en **Volver a original** en el cuadro de diálogo **Vista previa de plantilla**.
 
 * No se puede hacer clic en la URL en el correo electrónico que reciben los administradores si se editan las plantillas de correo electrónico **Se ha creado el perfil (registro automático)** y **Se ha creado el perfil (externo/socios)**. Se ha solucionado el problema.
