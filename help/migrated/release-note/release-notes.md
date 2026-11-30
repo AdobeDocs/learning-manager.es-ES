@@ -7,9 +7,9 @@ exl-id: ae9251b6-5326-42c2-881e-2ab3393d9e17
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: ba51f210cd63e074c009aa167173cfee35a44fe1
+source-git-commit: ef9a0b2025b894d8bf1211ab868d6a8e21426570
 workflow-type: tm+mt
-source-wordcount: '40347'
+source-wordcount: '40424'
 ht-degree: 55%
 ---
 # Notas de la versión de Adobe Learning Manager
@@ -64,6 +64,10 @@ Live Hub ahora admite sesiones de hasta 5000 asistentes, subtítulos opcionales 
 **Servidor de Protocolo de contexto de modelo para el Asistente del alumno:** Los alumnos pueden acceder a Learning Manager desde herramientas que ya utilizan, como ChatGPT, Claude y agentes personalizados, a través de un servidor de Protocolo de contexto de modelo (MCP). Los administradores configuran el servidor en la aplicación Integration Administrator. Proporciona funciones para buscar, enumerar inscripciones, obtener objetos de aprendizaje, obtener perfiles de usuario, responder preguntas sobre contenido de aprendizaje y obtener rutas de aprendizaje personalizadas.
 
 [Más información](/help/migrated/integration-admin/feature-summary/configure-alm-mcp-server.md)
+
+**Compatibilidad con LTI para NRPS:** Adobe Learning Manager ahora lee atributos de alumno personalizados a través del extremo opcional de Names and Role Provisioning Services of Learning Tools Interoperability. También las lee de la solicitud de inicio. Los atributos como país o ciudad se almacenan en campos de perfil agrupables. Los parámetros de inicio necesitan un prefijo necesario para que Adobe Learning Manager los reconozca. Algunos sistemas de aprendizaje, como Moodle, no admiten este punto final. Obtenga más información en la documentación de la integración.
+
+[Más información](/help/migrated/integration-admin/feature-summary/lti-support-for-nrps.md)
 
 **Email Builder para cursos e instancias:** La experiencia completa de Email Builder ahora está disponible para los correos electrónicos de nivel de curso y de instancia. Los administradores definen los diseños y las plantillas de las cuentas, y los autores personalizan los mensajes de correo electrónico de los cursos y las instancias al heredar el diseño y el formato. Una plantilla se vincula al diseño disponible más cercano y se puede desvincular una plantilla para editarla de forma independiente. La configuración de **Banner** y **Firma** se ha movido de la pestaña **Configuración**, que se ha quitado, a **Diseño global**. Si ya está habilitado Email Builder para su cuenta, recibirá estos cambios automáticamente.
 
@@ -320,12 +324,12 @@ Sólo se ve afectada la fila de encabezado; los datos de ubicación subyacentes 
 **El instructor no puede unirse a la clase virtual entre módulos**
 Los instructores no pueden unirse a la clase virtual al intentar entrar en una sala fuera de la hora programada de su módulo de curso asignado.
 
-Adobe Learning Manager utiliza una única clase virtual para todos los módulos de un curso. Cuando un instructor inicia la sala, la sesión se asocia con el módulo vinculado a la URL de combinación de ese instructor. Cualquier solicitud de unión posterior debe coincidir con el módulo activo asociado a la sala. Si otro instructor intenta unirse utilizando el vínculo de unirse de otro módulo mientras otro módulo está activo, se deniega el acceso a la sala. Solo puede haber un módulo activo en la sala compartida a la vez.
+Adobe Learning Manager utiliza una única clase virtual para todos los módulos de un curso. Cuando un instructor inicia la sala, la sesión se asocia con el módulo vinculado a la URL de combinación de ese instructor. Cualquier solicitud de unión posterior debe coincidir con el módulo activo asociado a la sala. Si otro instructor intenta unirse mediante el vínculo de combinación de un módulo diferente mientras otro módulo está activo, se deniega el acceso a la sala. Solo puede haber un módulo activo en la sala compartida a la vez.
 
 Este comportamiento se espera en la versión actual. Las mejoras para permitir que los instructores del curso se unan a la sala, independientemente del módulo activo, están previstas para una futura versión.
 
 **El audio se interrumpe cuando el micrófono y el altavoz difieren en macOS**
-El audio puede interrumpirse intermitentemente o el sonido puede aparecer distorsionado durante una sesión de clase virtual en macOS cuando el micrófono y el altavoz seleccionados son dispositivos diferentes. Este comportamiento puede producirse cuando se utilizan diferentes dispositivos para la entrada y salida de audio, como AirPods para el micrófono y el altavoz integrado para la reproducción. Dado que cada dispositivo introduce su propio retardo de audio, la cancelación de eco es menos eficaz y la supresión de ruido de fondo puede identificar erróneamente partes de la voz como ruido. Esto puede producir breves interrupciones de audio. El problema se nota más cuando la voz del altavoz se captura a un volumen bajo, como cuando el micrófono se coloca más lejos.
+El audio puede interrumpirse intermitentemente o el sonido puede aparecer distorsionado durante una sesión de clase virtual en macOS cuando el micrófono y el altavoz seleccionados son dispositivos diferentes. Este comportamiento puede producirse cuando se utilizan diferentes dispositivos para la entrada y salida de audio, como AirPods para el micrófono y el altavoz integrado para la reproducción. Dado que cada dispositivo introduce su propio retardo de audio, la cancelación de eco es menos eficaz y la supresión de ruido de fondo puede identificar erróneamente partes de la voz como ruido. Esto puede producir breves interrupciones de audio. El problema es más evidente cuando la voz del altavoz se captura a un volumen bajo, como cuando el micrófono se coloca más lejos.
 
 Esta es una limitación de plataforma conocida y no es específica de Adobe Learning Manager. Se ha observado un comportamiento similar en otras aplicaciones de conferencia. No se incluye ninguna corrección en esta versión y el problema se está evaluando para una futura versión.
 
