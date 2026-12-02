@@ -3,9 +3,9 @@ user-guide-title: Guía del administrador de Adobe Learning Manager
 breadcrumb-title: Learning Manager
 user-guide-description: Documentación de Adobe Learning Manager
 nudge: true
-source-git-commit: b41600793d54a08999e5e4aacf29840dd4365b33
+source-git-commit: f00d2be7e631c4c16cde39f504897731a12acd37
 workflow-type: tm+mt
-source-wordcount: '1946'
+source-wordcount: '1941'
 ht-degree: 32%
 ---
 
@@ -203,7 +203,7 @@ ht-degree: 32%
     * [Webhooks](/help/migrated/integration-admin/feature-summary/webhooks.md)
     * [Guía de uso de webhooks](/help/migrated/integration-admin/feature-summary/webhooks-usage-guide.md)
     * [Eventos de webhook para ediciones de instancias de objetos de aprendizaje por instructores](/help/migrated/integration-admin/feature-summary/webhook-instructor-edits.md)
-    * [Seguimiento de finalización de Go1 con webhooks](/help/migrated/integration-admin/feature-summary/go1-webhooks.md)
+    * Seguimiento de finalización de [Go1 con webhooks](/help/migrated/integration-admin/feature-summary/go1-webhooks.md)
   * [Con Credibilidad](integration-admin/feature-summary/credly-integration.md)
   * [Interoperabilidad de herramientas de aprendizaje](/help/migrated/integration-admin/feature-summary/learning-tools-interoperability.md)
   * [Vínculos profundos de LTI](/help/migrated/integration-admin/feature-summary/lti-deep-links.md)
@@ -433,7 +433,6 @@ ht-degree: 32%
   * [Cómo enviar un ticket de asistencia al Experience League](/help/migrated/how-to-submit-support-ticket.md)
   * [Crear una cuenta de prueba en Adobe Learning Manager](/help/migrated/create-trial-account.md)
 * Cambios de API {#api-changes}
-  * [Informe de usuarios incrementales (API de trabajos)](/help/migrated/incremental-user-report.md)
   * [Cambios en la API de la versión de diciembre de 2026](/help/migrated/api-changes-dec-2026.md)
   * [Cambios en la API en la versión de septiembre de 2026](/help/migrated/api-changes-sep-2026.md)
   * [Cambios en la API de la versión de agosto de 2026](/help/migrated/api-changes-august-2026.md)

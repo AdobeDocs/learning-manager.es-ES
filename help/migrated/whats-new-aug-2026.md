@@ -3,7 +3,7 @@ description: Descubra las nuevas funciones y mejoras de la versión de agosto de
 jcr-language: en_us
 title: Novedades de la versión de agosto de 2026 de Adobe Learning Manager
 exl-id: da46f186-3ff3-422a-af49-31c7405fd584
-source-git-commit: 123ab618e2e052ef63800463be939de93b5eb99f
+source-git-commit: f00d2be7e631c4c16cde39f504897731a12acd37
 workflow-type: tm+mt
 source-wordcount: '2644'
 ht-degree: 0%
@@ -228,7 +228,7 @@ Obtén más información sobre [cambios en la API en la versión de agosto de 20
 |---|---|
 | **MQA: Puntuación más reciente frente a la más alta** | En los módulos con varios intentos, los autores ahora pueden elegir si la puntuación de intento más reciente o más alta se registra en la transcripción del alumno y se utiliza en los cálculos del libro de calificaciones. La opción Más reciente era el valor predeterminado existente y sigue siéndolo cuando la configuración no está configurada. Para obtener más información, consulte [Libro de calificaciones para autores](/help/migrated/authors/feature-summary/alm-author-gradebook.md#configurescoresettingsmultipleattempts). |
 | **Vista previa de contenido en biblioteca de contenido** | Ahora, los autores pueden obtener una vista previa de los archivos de contenido cargados directamente en la biblioteca de contenido antes de añadirlos a los cursos. Obtenga más información sobre [previsualización de la biblioteca de contenido](/help/migrated/authors/feature-summary/content-library.md#previewcontentlibrary). |
-| **Informe incremental de usuarios** | Un nuevo informe de usuario basado en API devuelve solo los usuarios creados o modificados desde la última solicitud, lo que reduce la transferencia de datos para cuentas grandes mediante flujos de trabajo automatizados de sincronización de usuarios. Obtenga más información sobre el [Informe de usuarios incrementales](/help/migrated/incremental-user-report.md). |
+| **Informe incremental de usuarios** | Un nuevo informe de usuario basado en API devuelve solo los usuarios creados o modificados desde la última solicitud, lo que reduce la transferencia de datos para cuentas grandes mediante flujos de trabajo automatizados de sincronización de usuarios. Obtenga más información sobre el [Informe de usuarios incrementales](/help/migrated/api-changes-august-2026.md#incremental-user-report). |
 | **11 nuevos idiomas en el reproductor Fluidic** | El reproductor Fluidic ahora admite 11 idiomas adicionales, incluida la compatibilidad con scripts de derecha a izquierda (RTL). Más información sobre [Reproductor Fluidic](/help/migrated/learners/feature-summary/fluidic-player.md). |
 | **Migración del módulo LTI** | Los módulos existentes de LTI 1.1 ahora se pueden migrar a LTI 1.3 usando la herramienta de migración. Obtenga más información sobre la [migración de módulos LTI](/help/migrated/integration-admin/feature-summary/migration-manual.md#migrationofltimodules). |
 | **Generador de correo electrónico: Compatibilidad con el editor de texto enriquecido** | Las plantillas de correo electrónico de Adobe Learning Manager ahora admiten formato de texto enriquecido, archivos adjuntos y automatizaciones personalizadas. Más información sobre [Email Builder](/help/migrated/administrators/feature-summary/email-builder.md). |
