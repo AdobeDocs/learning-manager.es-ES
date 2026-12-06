@@ -164,7 +164,7 @@ No copie cookies del navegador, credenciales de sesión del navegador u otros en
 
 ### Obtener un token de acceso de alumno {#obtain-token}
 
-El extremo A2A utiliza el flujo de código de autorización estándar de Adobe Learning Manager OAuth 2.0. Todas las direcciones URL de OAuth utilizan el mismo `<your-alm-domain>` que la tarjeta del agente. Encontrará todos los detalles en el [Manual del desarrollador](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual).
+El extremo A2A utiliza el flujo de código de autorización estándar de Adobe Learning Manager OAuth 2.0. Todas las direcciones URL de OAuth utilizan el mismo `<your-alm-domain>` que la tarjeta del agente. Encontrará todos los detalles en el [Manual del desarrollador](https://experienceleague.adobe.com/es/docs/learning-manager/using/integration/developer-manual).
 
 1. **Registrar una aplicación.** Un administrador de integración crea una aplicación en Adobe Learning Manager (*Administrador de integración → Aplicaciones → Registrar*) con su URL de redirección y los ámbitos `learner:read` y `learner:write`. `learner:write` es necesario para las acciones que cambian los datos del alumno, como guardar una ruta de aprendizaje personalizada. Anote los `client_id` y `client_secret`.
 2. **Enviar al alumno para que inicie sesión.**
