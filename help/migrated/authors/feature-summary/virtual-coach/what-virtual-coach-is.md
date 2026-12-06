@@ -6,9 +6,9 @@ exl-id: f876ff9a-69d0-4317-883e-5d4a947aba29
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '1637'
+source-wordcount: '1662'
 ht-degree: 0%
 ---
 
@@ -97,6 +97,8 @@ Un autor crea cada juego de roles a partir de materiales que proporciona: docume
 ## Cómo funciona la puntuación
 
 Cada juego de roles produce una puntuación global formada por una **puntuación de conocimiento** (si el alumno cubrió los temas necesarios y proporcionó información precisa) y una **puntuación de estilo** (cómo se comunicó el alumno: ritmo, claridad, palabras para rellenar, longitud de la oración y energía). Los autores establecen el peso de cada componente cuando configuran el escenario. Entiende el desglose completo de cómo se calculan estas puntuaciones y cómo interpretar un informe. Obtén información sobre [el conocimiento del informe de rendimiento de Virtual Coach](/help/migrated/learners/feature-summary/virtual-coach/understand-virtual-coach-performance-report.md).
+
+La puntuación de aprobado, los grosores de los temas y la proporción Conocimiento/Estilo se bloquean una vez publicado el juego de roles. Vea [Configuración bloqueada después de publicar](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing) para obtener más información.
 
 ## Capacidades clave
 

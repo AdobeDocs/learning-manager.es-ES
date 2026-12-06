@@ -6,9 +6,9 @@ exl-id: 7047c89f-5f1c-4e0a-a908-20ef0eb9667d
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: d0e6ca1bc7e74c18b555ee253caae2ee4b7c8943
 workflow-type: tm+mt
-source-wordcount: '2307'
+source-wordcount: '2430'
 ht-degree: 1%
 ---
 # Configuración avanzada en Adobe Learning Manager
@@ -322,6 +322,23 @@ Vea [Administrar días festivos](../../../getting-started-with-live-hub/manage-h
 Cree y administre una biblioteca de ubicaciones de clase físicas o virtuales. Los autores y los administradores pueden utilizar estas ubicaciones para configurar eventos de formación con instructor (ILT). La función garantiza que los detalles de la clase, como los límites de plazas y la información de ubicación, estén preconfigurados y sean de fácil acceso.
 
 Consulte [Agregar ubicaciones de clase en Adobe Learning Manager](/help/migrated/administrators/feature-summary/classroom.md) para obtener más información.
+
+## Catálogo público
+
+La configuración de Catálogo público en Adobe Learning Manager permite a los administradores hacer que el contenido de aprendizaje sea accesible para los visitantes sin que tengan que iniciar sesión. Los administradores pueden controlar qué catálogos están disponibles públicamente, configurar la forma en que los motores de búsqueda y los asistentes de inteligencia artificial descubren las páginas de aprendizaje públicas y configurar la entrega de datos para experiencias de aprendizaje personalizadas o descentralizadas mediante puntos finales de servicio y dominios permitidos.
+
+<!-- Administrators can control which catalogs are publicly available, enable content playback for eligible learning modules, and configure how search engines and AI assistants discover public learning pages.-->
+
+**Puntos clave**
+
+- Seleccione catálogos específicos o haga que todos los catálogos sean públicamente accesibles.
+- Permite a los visitantes explorar cursos, rutas de aprendizaje y certificaciones sin iniciar sesión.
+  <!-- Enable content playback for supported self-paced learning modules marked for public consumption by authors.-->
+- Configure la capacidad de detección pública y controle el acceso de los rastreadores de búsqueda e IA.
+- Configurar metadatos de objetos de aprendizaje individuales y predeterminados.
+- Gestiona la configuración de entrega de datos para experiencias de aprendizaje personalizadas o descentralizadas.
+
+Consulte [Aprendizaje no registrado en el administrador de aprendizaje de Adobe](../non-logged-in-experience.md) para obtener más información.
 
 ## Informes
 

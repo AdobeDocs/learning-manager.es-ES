@@ -6,7 +6,7 @@ exl-id: da46f186-3ff3-422a-af49-31c7405fd584
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 20a0924f2fb9abe907806aae75fc4da118c33c84
 workflow-type: tm+mt
 source-wordcount: '1802'
 ht-degree: 0%
@@ -99,7 +99,7 @@ Ver [Diseñar certificados personalizados](/help/migrated/administrators/feature
 
 La experiencia sin iniciar sesión en Experience Builder permite a las organizaciones mostrar su contenido de aprendizaje y páginas del portal a todos los visitantes, incluidos los que no han iniciado sesión. Esta función está diseñada para atraer, informar e interactuar con posibles alumnos, ya que ofrece una vista previa fluida y de marca de sus ofertas de formación antes de solicitarles que inicien sesión o se inscriban.
 
-Ver la experiencia de [inicio de sesión no registrado en Experience Builder](/help/migrated/administrators/feature-summary/experience-builder/non-logged-in-experience.md)
+Ver la experiencia de [inicio de sesión no registrado en Experience Builder](./administrators/feature-summary/non-logged-in-experience.md)
 
 ## Mejoras de búsqueda avanzadas
 

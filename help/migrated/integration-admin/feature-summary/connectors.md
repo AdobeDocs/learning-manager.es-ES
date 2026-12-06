@@ -6,9 +6,9 @@ contentowner: mmanuel
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 881f7084eee643e8f3e91f89961332e310a6252b
 workflow-type: tm+mt
-source-wordcount: '1426'
+source-wordcount: '1457'
 ht-degree: 6%
 ---
 
@@ -244,7 +244,11 @@ El conector Training Data Access permite a las organizaciones crear interfaces d
 - Creación de experiencias de aprendizaje descentralizadas
 - Funciones avanzadas de búsqueda y filtrado.
 
-Para obtener más información, consulte [Conector de acceso a datos de formación](/help/migrated/integration-admin/feature-summary/training-data-access-connector.md).
+>[!NOTE]
+> 
+> A partir de la versión M47 de diciembre de 2026, el conector de Training Data Access (TDA) ya no se usa. Los administradores deben habilitar el acceso no registrado a los metadatos de formación mediante la configuración Activar catálogo público .
+
+Para obtener más información, consulte [Activar catálogo público](../../administrators/feature-summary/non-logged-in-experience.md).
 
 ## Conectores de comercio electrónico y marketing
 

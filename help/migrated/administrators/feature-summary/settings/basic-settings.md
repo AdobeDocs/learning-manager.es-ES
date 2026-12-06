@@ -6,7 +6,7 @@ exl-id: b5cbe224-e3ee-4ac2-8d9b-95249044dfa6
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: be7170bc8e384e0084eaa62b6f31ac0332bac6b5
+source-git-commit: f087a34e49c4bb160e5a92797415abc637ff5934
 workflow-type: tm+mt
 source-wordcount: '7194'
 ht-degree: 4%
@@ -411,20 +411,19 @@ Este ajuste es opcional. Los envíos de equipos funcionan sin ella, y los instru
 Al activar esta configuración de cuenta, Adobe Learning Manager agrupa automáticamente a los alumnos inscritos en equipos un número determinado de días antes del inicio de cada instancia del curso. El ajuste está desactivado de forma predeterminada. Los autores pueden ajustar la programación de sus cursos y los instructores pueden seguir creando equipos manualmente.
 
 1. En la aplicación de administrador, seleccione **Configuración** > **General**.
-
-1. En la **sección de formación de equipo automática para envíos basados en el equipo**, selecciona **Editar**. La opción permanece desactivada de forma predeterminada.
+2. En la **sección Formación automática de equipos para envíos basados en equipos**, selecciona **Editar**. La opción permanece desactivada de forma predeterminada.
 
    ![Sección de formación de equipo automática en Configuración general](assets/Group-Team-submission-and-rubric-based-assessments-image1.png "Sección de formación de equipo automática")
 
-1. Seleccione la casilla de verificación **Habilitar**.
+3. Seleccione la casilla de verificación **Habilitar**.
 
    ![Marcar la casilla de verificación para la formación automática del equipo](assets/Group-Team-submission-and-rubric-based-assessments-image2.png "Marcar la casilla de verificación")
 
-1. En **Programación de formación de equipos**, escriba el número de días en el campo **Crear equipos**. El valor debe ser 0 o superior. Este campo es obligatorio.
+4. En **Programación de formación de equipos**, escriba el número de días en el campo **Crear equipos**. El valor debe ser 0 o superior. Este campo es obligatorio.
 
    ![Crear campo de equipos en la programación de formación de equipos](assets/Group-Team-submission-and-rubric-based-assessments-image3.png "Programación de formación de equipos")
 
-1. Seleccione **Guardar**.
+5. Seleccione **Guardar**.
 
 La configuración solo funciona para los cursos que tienen un módulo de envío de archivos basado en el equipo y una fecha de inicio de la instancia.
 

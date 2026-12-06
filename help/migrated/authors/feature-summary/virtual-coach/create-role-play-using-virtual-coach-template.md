@@ -6,9 +6,9 @@ exl-id: f37e93ef-6d76-4b7c-b4c3-f3f8c57b143c
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '365'
+source-wordcount: '406'
 ht-degree: 0%
 ---
 
@@ -23,7 +23,9 @@ Las plantillas se organizan por dominio, tipo de simulación e idioma. Usa los f
 >[!TIP]
 >
 >La selección de una plantilla no le bloquea en su configuración predeterminada. Todos los campos, incluidos el fondo personal, los temas, las ponderaciones de puntuación y la apertura de la conversación, se pueden editar después de seleccionar la plantilla. Trata las plantillas como un punto de partida, no como un diseño final. Para obtener una explicación completa de cada campo configurable, consulte [crear y publicar un juego de roles de Entrenador virtual](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md).
-
+>
+>
+>Antes de publicar, tenga en cuenta que la puntuación de aprobado, los grosores de los temas, la relación conocimiento/estilo y la opción de carga de presentación del alumno solo se pueden editar hasta que se publique el juego de roles. Después de eso, están bloqueados. Vea [Configuración bloqueada después de publicar](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing) para obtener más información.
 
 1. Inicie sesión en Adobe Learning Manager como autor.
 2. Seleccione **Entrenador virtual** en el panel de navegación izquierdo.
