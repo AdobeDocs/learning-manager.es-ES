@@ -418,7 +418,7 @@ Una vez que se publica un juego de roles, se bloquean las cuatro opciones siguie
 
 ### Ponderaciones del tema
 
-****Qué es:**** Porcentaje asignado a cada tema de evaluación (por ejemplo, Administración de objeciones = 25% y Conocimiento del producto = 30%). Todos los pesos de temas deben ser del 100%.
+**&#x200B;**&#x200B;Qué es:**&#x200B;** Porcentaje asignado a cada tema de evaluación (por ejemplo, Administración de objeciones = 25% y Conocimiento del producto = 30%). Todos los pesos de temas deben ser del 100%.
 
 **Por qué está bloqueado:** Los pesos de los temas determinan directamente cómo se calculan las puntuaciones. Si se cambian después de la publicación, los alumnos anteriores se puntuarán con criterios diferentes a los de los alumnos posteriores. Los datos históricos sobre el desempeño dejarían de ser comparables y las evaluaciones terminadas podrían quedar invalidadas.
 
