@@ -7,9 +7,9 @@ exl-id: ae9251b6-5326-42c2-881e-2ab3393d9e17
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: ef9a0b2025b894d8bf1211ab868d6a8e21426570
+source-git-commit: 20a0924f2fb9abe907806aae75fc4da118c33c84
 workflow-type: tm+mt
-source-wordcount: '40424'
+source-wordcount: '40487'
 ht-degree: 55%
 ---
 # Notas de la versión de Adobe Learning Manager
@@ -77,15 +77,15 @@ Live Hub ahora admite sesiones de hasta 5000 asistentes, subtítulos opcionales 
 
 [Más información](/help/migrated/administrators/feature-summary/safe-exam-browser.md)
 
-**Mejoras no iniciadas:** Learning Manager ahora permite el acceso controlado al contenido de aprendizaje sin necesidad de que los usuarios inicien sesión.
+**Mejoras en la experiencia sin registro:** Adobe Learning Manager presenta Public Catalog, una página de configuración centralizada que permite a los administradores administrar el acceso público al contenido de aprendizaje y controlar cómo descubren las ofertas de aprendizaje los visitantes sin registro, los motores de búsqueda y los asistentes de inteligencia artificial.
 
-* **Consumo de contenido sin iniciar sesión:** Los administradores activan o desactivan el acceso sin iniciar sesión para la cuenta. Los autores hacen que un curso completo, o módulos específicos, esté disponible sin iniciar sesión. Las rutas de aprendizaje y las certificaciones siguen la configuración de los cursos que contienen. Solo se admite el contenido con ritmo personalizado.
-* **Catálogos públicos:** Los administradores eligen qué catálogos aparecen en la academia pública.
-* **Descubrimiento por parte de motores de búsqueda y asistentes de inteligencia artificial (Beta):** Los motores de búsqueda y los asistentes de inteligencia artificial pueden descubrir academias públicas. Cada academia recibe su propio mapa del sitio y robots.txt, y Learning Manager genera meta títulos, meta descripciones y datos estructurados automáticamente. Esta capacidad requiere un dominio personalizado en Adobe Learning Manager nativo.
+El conector de Acceso a datos de formación (TDA), anteriormente disponible para los administradores de integración, ha quedado obsoleto y su funcionalidad ahora está disponible en la configuración de Catálogo público.  Los administradores pueden administrar los dominios de la lista de permitidos y la recuperación de datos, así como buscar puntos finales de servicio desde la entrega de datos en la configuración del Catálogo público.
 
->[!NOTE]
->
->La documentación de esta función estará disponible en breve.
+**Cómo funcionan los catálogos públicos**
+
+* Los administradores pueden activar el catálogo público en Configuración avanzada, seleccionar los catálogos que se mostrarán en la academia pública y controlar cómo los motores de búsqueda y los asistentes de inteligencia artificial detectan las páginas de aprendizaje público. Adobe Learning Manager también admite la detección mediante mapas de sitio generados automáticamente, archivos robots.txt y datos estructurados. Vea [Experiencia de inicio de sesión no iniciado](../administrators/feature-summary/non-logged-in-experience.md) para obtener más información.
+* Los autores pueden crear y administrar contenido de aprendizaje que puede estar disponible a través de catálogos públicos. Vea [Crear un curso sin registro](/help/migrated/authors/feature-summary/non-logged-in-course.md) para obtener más información.
+* Los alumnos pueden explorar contenido de aprendizaje disponible públicamente sin iniciar sesión y descubrir oportunidades de aprendizaje relevantes mediante los motores de búsqueda y los asistentes de IA. Vea [Explorar cursos sin iniciar sesión](../learners/feature-summary/non-logged-in-course-learners.md) para obtener más información.
 
 **Entrenador virtual:** El Entrenador virtual es una solución de orientación y juego de roles basada en IA que permite a los alumnos practicar conversaciones realistas en el lugar de trabajo. Admite nueve idiomas y se puede utilizar como ayuda de trabajo independiente o incrustarse en un curso.
 

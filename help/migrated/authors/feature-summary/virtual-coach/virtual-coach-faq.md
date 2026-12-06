@@ -6,9 +6,9 @@ exl-id: b8955b04-4655-413a-b570-a05b1f76285c
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '1904'
+source-wordcount: '1960'
 ht-degree: 0%
 ---
 
@@ -29,9 +29,10 @@ Esto depende del tipo de persona que seleccione. **System Personas** solo admite
 
 4. **¿Cómo puedo escribir un buen mensaje para el Asistente de creación conjunta de IA?**
 Escriba una breve descripción que describa el escenario, como `Handling price objections in enterprise sales` o `Pitching our new product to a buying committee`. A continuación, el asistente de inteligencia artificial le hace preguntas de seguimiento para ayudarle a crear los temas de información general, personalidad de inteligencia artificial y evaluación. Proporciona todo el contexto que puedas sobre la situación, el papel y las preocupaciones del personaje, y cómo quieres medir el éxito: más detalles en tu descripción inicial significa menos idas y venidas en el chat. Consulta [recopilar materiales para un juego de roles de entrenador virtual](/help/migrated/authors/feature-summary/virtual-coach/gather-materials-for-virtual-coach-role-play.md) para obtener una plantilla de solicitud más completa.
-
 5. **¿Puedo editar un juego de roles después de publicarlo?**
 Sí. Los cambios en la configuración personal, los temas y otras configuraciones surten efecto inmediatamente para cualquier juego de roles no publicado. Si ya se ha publicado un juego de funciones y se ha asignado a los alumnos, vuelva a publicarlo después de realizar cambios para que los alumnos vean la versión más reciente.
+
+   **Excepción:** Cuatro configuraciones están bloqueadas después de la publicación y no se pueden editar: la puntuación de aprobado, los pesos de los temas, la relación Conocimiento/Estilo y el botón de alternancia Permitir a los alumnos cargar su propia presentación. Al bloquearlos, la puntuación, los datos de finalización y los informes siguen siendo coherentes, por lo que todos los alumnos se miden según el mismo estándar. Vea [Configuración bloqueada después de publicar](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing) para obtener más información.
 
 Para preguntas generales sobre productos, licencias y administración, consulta las [Preguntas frecuentes de Adobe Learning Manager Virtual Coach](/help/migrated/authors/feature-summary/virtual-coach/virtual-coach-faq.md).
 

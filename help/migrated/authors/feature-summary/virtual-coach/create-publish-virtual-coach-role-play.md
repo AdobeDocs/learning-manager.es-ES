@@ -6,9 +6,9 @@ exl-id: f37e93ef-6d76-4b7c-b4c3-f3f8c57b143c
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '4850'
+source-wordcount: '5730'
 ht-degree: 0%
 ---
 
@@ -147,6 +147,8 @@ Una vez que hayas rellenado la información relevante, selecciona **Guardar**.
 >[!NOTE]
 >
 >Los cambios en la configuración personal surten efecto inmediatamente para cualquier juego de roles no publicado. Si edita un juego de roles que ya está publicado y asignado a los alumnos, vuelva a publicarlo para aplicar el personaje actualizado a futuras sesiones.
+>
+>Esto se aplica solo a la configuración personal. La puntuación de aprobado, los grosores de los temas, la relación conocimiento/estilo y la opción de carga de presentación del alumno se bloquean una vez publicado el juego de roles, por lo que la edición y la republicación no pueden cambiarlos. Vea [Configuración bloqueada después de publicar](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing) para obtener más información.
 
 ## Configurar una presentación para la simulación
 
@@ -166,6 +168,8 @@ Una vez que cargues una presentación, la opción **Permitir a los alumnos carga
 Seleccione **Permitir a los alumnos cargar su propia presentación** si desea que cada alumno practique con su propia versión de una presentación en lugar de una compartida. Esto resulta útil cuando se evalúa a los alumnos en una presentación que han preparado personalmente, como una reseña empresarial o un discurso de ventas personalizado. Este botón deslizante está desactivado de forma predeterminada; cuando se activa, los alumnos ven un mensaje de carga al inicio de la sesión.
 
 >[!NOTE]
+>
+>La opción de carga de presentación del alumno está bloqueada después de la publicación. El botón de alternancia Permitir a los alumnos cargar su propia presentación no se puede cambiar una vez publicado el juego de funciones. La configuración de la presentación se bloquea en la publicación para mantener coherentes la experiencia de aprendizaje y los criterios de evaluación. Si se cambia este botón después, se crearán dos experiencias diferentes: algunos alumnos solo habrían utilizado la presentación estándar, mientras que otros podrían cargar la suya propia. Los alumnos completarían de manera efectiva diferentes versiones de la misma evaluación, por lo que su rendimiento no se podía comparar de forma justa. También podría afectar la coherencia con la que el usuario de IA proporciona comentarios, ya que sus respuestas pueden calibrarse según el contenido de la presentación esperada. Debe cargar una presentación predeterminada antes de activar este botón deslizante para que cada alumno tenga al menos una presentación disponible, aunque no cargue la suya propia. Vea [Configuración bloqueada después de publicar](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing) para obtener más información.
 >
 >Asegúrate de que todas las presentaciones que cargues estén accesibles. Usa suficiente contraste de color, incluye texto alternativo para las imágenes y evita contenido que se base solo en el color para transmitir significado.
 
@@ -277,6 +281,10 @@ Cada fila de la tabla de temas representa un área de conversación necesaria:
 | Vínculo útil | Una URL opcional que se muestra en la página de análisis del alumno junto con los criterios de evaluación. |
 | Crear o romper | Cuando está activada, si el alumno no aborda este tema, la puntuación final de la simulación es 0, independientemente del rendimiento de otros temas |
 
+>[!NOTE]
+>
+>Los pesos de los temas se bloquean después de la publicación. El porcentaje asignado a cada tema de evaluación (por ejemplo, Tratamiento de objeciones = 25% y Conocimiento del producto = 30%) debe sumar el 100%. Los pesos de los temas determinan directamente cómo se calculan las puntuaciones. Si se cambian después de la publicación, los alumnos anteriores se puntuarán con criterios diferentes a los de los alumnos posteriores. Los datos históricos sobre el desempeño dejarían de ser comparables y las evaluaciones terminadas podrían quedar invalidadas. Vea [Configuración bloqueada después de publicar](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing) para obtener más información.
+
 ![](/help/migrated/authors/feature-summary/assets/virtual_coach6.png)
 *Cada fila de tema define qué evaluar, cuánto vale y si es necesario aprobar.*
 
@@ -286,7 +294,7 @@ Cada fila de la tabla de temas representa un área de conversación necesaria:
 2. Seleccione **Agregar tema**. Aparece una nueva fila con campos vacíos.
 3. Escriba el nombre del tema en el campo **Tema**. Utilice una etiqueta breve y descriptiva que refleje el área de conversación, por ejemplo, `Opening and Rapport`, `Handling Objections` o `Agreeing Next Steps`.
 4. Escriba las directrices de evaluación en el campo **Directrices de evaluación**. Escríbalas como una instrucción de finalización que empiece por: &quot;Para tratar este tema correctamente, el alumno debe...&quot;
-5. Escriba un porcentaje en el campo **Grosor**. Distribuir grosores en todos los temas para que el total sea igual al 100 %.
+5. Escriba un porcentaje en el campo **Grosor**. Distribuir grosores en todos los temas para que el total sea igual al 100 %. Los pesos se bloquean una vez que se publica el juego de rol.
 6. Opcionalmente, selecciona **Hacer clic para agregar vídeo** para adjuntar un vídeo de ejemplo, o **Hacer clic para agregar URL** para adjuntar un enlace útil, como un artículo de la base de conocimiento o un localizador de producto.
 7. Opcionalmente, habilite **Make or Break** para temas no negociables.
 8. Repita el proceso para cada tema que desee incluir y, a continuación, seleccione **Hecho**.
@@ -348,6 +356,10 @@ Cuando grabe un vídeo según las prácticas recomendadas, describa todas las ac
 >
 >Para las evaluaciones formales, una puntuación de aprobado de 75 a 80 es típica. Para los juegos de rol de modo de práctica en los que el objetivo es el desarrollo de habilidades en lugar de la certificación, considere un umbral inferior o habilite el **Modo de práctica**.
 
+>[!NOTE]
+>
+>**La puntuación de aprobado está bloqueada después de publicar**. Es la puntuación mínima (por ejemplo, 70 %, 80 % o 90 %) que un alumno debe obtener para completar el juego de roles. Una vez que los alumnos comienzan a completar el juego de funciones, cambiar la nota de aprobado haría que los datos de finalización y los informes fueran incoherentes: los alumnos que aprueben con un 70 % se mantendrán en un nivel diferente al de los evaluados con un 80 %, por lo que las comparaciones de rendimiento y el seguimiento del cumplimiento ya no serían fiables. Vea [Configuración bloqueada después de publicar](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing) para obtener más información.
+
 **Grosores de puntuación de IA** establecen en qué medida el componente Conocimiento (si el alumno ha tratado los temas necesarios y ha proporcionado información precisa) y el componente Estilo (ritmo, claridad, palabras para rellenar, longitud de frase, energía) contribuyen cada uno a la puntuación general. Arrastre el regulador para ajustar el equilibrio; los dos valores siempre suman el 100 % y el valor predeterminado es Conocimiento 70 % / Estilo 30 %. Para obtener orientación sobre cómo los alumnos interpretan estas puntuaciones, consulte [comprender el informe de rendimiento de Virtual Coach](/help/migrated/learners/feature-summary/virtual-coach/understand-virtual-coach-performance-report.md).
 
 | Tipo de escenario | Proporción recomendada | Razón |
@@ -356,6 +368,10 @@ Cuando grabe un vídeo según las prácticas recomendadas, describa todas las ac
 | Capacitación de ventas | 60% Conocimiento / 40% Estilo | La entrega importa tanto como el mensaje en las conversaciones con los clientes |
 | Desarrollo del liderazgo | 70% Conocimiento / 30% Estilo | Equilibrado: tanto el contenido como el tono son esenciales en las conversaciones de las personas |
 | Entrenamiento de comunicación | 40% Conocimiento / 60% Estilo | El estilo es el objetivo principal del aprendizaje |
+
+>[!NOTE]
+>
+>La relación Conocimiento/Estilo se bloquea después de la publicación. Esta es la división general entre la puntuación basada en el conocimiento (lo que dice el alumno) y la puntuación basada en el estilo (cómo lo dice), establecidas normalmente como porcentajes como 70 % de conocimiento / 30 % de estilo. Al igual que los pesos de temas, esta proporción determina de manera fundamental cómo la IA evalúa el rendimiento. Si se cambiara, se medirían los distintos alumnos en función de los distintos estándares, lo que socavaría el análisis comparativo y el seguimiento del progreso de los alumnos. Vea [Configuración bloqueada después de publicar](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing) para obtener más información.
 
 **Habilitar el modo de práctica para los alumnos** permite a los alumnos solicitar sugerencias durante la simulación para ayudarles a mantenerse al día, lo que resulta útil para el aprendizaje en las primeras etapas. Cuando está habilitada, puede establecer **Sugerencias máximas por sesión** (valor predeterminado de 5, ajustable de 1 a 10) y la duración de la visibilidad de la sugerencia (valor predeterminado de 30 segundos).
 
@@ -390,7 +406,45 @@ Estos ajustes opcionales controlan cómo y cuándo finaliza la simulación y có
 
 **Habilitar subtítulos personales de inteligencia artificial** muestra en pantalla el texto de lo que dice el personal de inteligencia artificial en tiempo real. Habilite esta opción para los alumnos con dificultades auditivas o que practiquen en un segundo idioma, para entornos ruidosos o para escenarios en los que leer las palabras exactas del personaje sea importante para comprender las objeciones con matices.
 
-## Publish: el juego de roles del entrenador virtual
+## Configuración bloqueada después de publicar {#settings-locked-after-publishing}
+
+Una vez que se publica un juego de roles, se bloquean las cuatro opciones siguientes. Al bloquearlos, la puntuación, los datos de finalización y los informes siguen siendo coherentes, por lo que todos los alumnos se miden según el mismo estándar.
+
+### Puntuación de aprobado
+
+**Qué es:** Puntuación mínima (por ejemplo, 70 %, 80 % o 90 %) que debe obtener un alumno para completar el juego de roles.
+
+**Motivos por los que está bloqueado:** Una vez que los alumnos comienzan a completar el juego de funciones, cambiar la nota de aprobado haría que los datos de finalización y los informes fueran incoherentes. Los alumnos que aprueben el 70 % se someterán a un estándar diferente al 80 %, por lo que las comparaciones de rendimiento y el seguimiento del cumplimiento ya no serían fiables.
+
+### Ponderaciones del tema
+
+**&#x200B;**&#x200B;Qué es:**&#x200B;** Porcentaje asignado a cada tema de evaluación (por ejemplo, Administración de objeciones = 25% y Conocimiento del producto = 30%). Todos los pesos de temas deben ser del 100%.
+
+**Por qué está bloqueado:** Los pesos de los temas determinan directamente cómo se calculan las puntuaciones. Si se cambian después de la publicación, los alumnos anteriores se puntuarán con criterios diferentes a los de los alumnos posteriores. Los datos históricos sobre el desempeño dejarían de ser comparables y las evaluaciones terminadas podrían quedar invalidadas.
+
+### Relación Conocimiento/Estilo
+
+**Qué es:** La división general entre puntuación basada en conocimientos (lo que dice el alumno) y puntuación basada en estilos (cómo lo dicen), normalmente se establece como porcentajes como 70 % de conocimiento / 30 % de estilo.
+
+**Motivos por los que está bloqueado:** Al igual que los pesos de los temas, esta proporción determina de manera fundamental cómo la IA evalúa el rendimiento. Si se cambiara, se medirían los distintos alumnos en función de los distintos estándares, lo que socavaría el análisis comparativo y el seguimiento del progreso de los alumnos.
+
+### Permitir a los alumnos cargar su propia presentación
+
+**Qué es:** Cambiar la configuración de presentación de un juego de roles que permite a los alumnos cargar su propia presentación en lugar de usar la que ha proporcionado.
+
+**Motivos por los que está bloqueado:** La configuración de la presentación bloquea la publicación para mantener coherentes la experiencia de aprendizaje y los criterios de evaluación. Si se cambia este botón después, se crearán dos experiencias diferentes: algunos alumnos solo habrían utilizado la presentación estándar, mientras que otros podrían cargar la suya propia. Los alumnos completarían de manera efectiva diferentes versiones de la misma evaluación, por lo que su rendimiento no se podía comparar de forma justa. También podría afectar la coherencia con la que el usuario de IA proporciona comentarios, ya que sus respuestas pueden calibrarse según el contenido de la presentación esperada.
+
+>[!NOTE]
+>
+>Debe cargar una presentación predeterminada antes de activar este botón deslizante. De este modo, cada alumno tiene disponible al menos una presentación, aunque no cargue la suya propia.
+>
+>Antes de seleccionar Publish, revise la puntuación de aprobado, los grosores de los temas, la relación conocimiento/estilo y la configuración de carga de presentaciones del alumno. Estos cuatro ajustes no se pueden cambiar después de publicar el juego de roles. Vea [Configuración bloqueada después de publicar](#settings-locked-after-publishing) para obtener más información.
+
+### Publish: el juego de roles del entrenador virtual
+
+>[!NOTE]
+>
+>Antes de seleccionar **Publish**, revise la puntuación de aprobado, los pesos de los temas, la relación conocimiento/estilo y la configuración de carga de presentación del alumno. Estos cuatro ajustes no se pueden cambiar después de publicar el juego de roles. Vea [Configuración bloqueada después de publicar](#settings-locked-after-publishing) para obtener más información.
 
 Después de configurar todas las secciones, seleccione **Publish**.
 

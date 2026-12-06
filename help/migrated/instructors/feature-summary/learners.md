@@ -7,9 +7,9 @@ exl-id: 2f4f8589-2350-4683-a141-809084d6309a
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: 73a56c810d5222b6ab6f128db9661ff7fb6d2c93
+source-git-commit: f087a34e49c4bb160e5a92797415abc637ff5934
 workflow-type: tm+mt
-source-wordcount: '3424'
+source-wordcount: '3448'
 ht-degree: 26%
 ---
 # Administrar a los alumnos de la sesión
@@ -283,19 +283,17 @@ Como instructor, puede crear equipos para cada instancia de un curso que tenga u
 
    Opción ![Equipos en el panel de navegación izquierdo](assets/Group-Team-submission-and-rubric-based-assessments-image17.png "Página de administración de equipos")
 
-1. Para encontrar un curso, búsquelo u ordene la lista por la fecha de la última actualización.
-
-1. Seleccione la instancia del curso. La página Instancia muestra los alumnos no asignados y los equipos.
+2. Para encontrar un curso, búsquelo u ordene la lista por la fecha de la última actualización.
+3. Seleccione la instancia del curso. La página Instancia muestra los alumnos no asignados y los equipos.
 
 ### Crear equipos con una regla
 
 1. En la página Instancia, seleccione los alumnos no asignados que se van a dividir en equipos.
-
-1. Elija una regla. Seleccione **Acción** > **Formar un solo equipo** o **Formar varios equipos**.
+2. Elija una regla. Seleccione **Acción** > **Formar un solo equipo** o **Formar varios equipos**.
 
    ![Menú Acción con reglas de formación de equipo](assets/Group-Team-submission-and-rubric-based-assessments-image18.png "Menú Acción")
 
-1. Si selecciona **Formar varios equipos**, indique el número de alumnos de cada equipo. El valor debe ser 1 o superior. La página muestra cuántos equipos se crearán. Por ejemplo, con 94 alumnos y 2 alumnos por equipo, se crean 47 equipos. Si el número es mayor que el número de alumnos inscritos, aparece un mensaje de error. Introduce un número más pequeño.
+3. Si selecciona **Formar varios equipos**, indique el número de alumnos de cada equipo. El valor debe ser 1 o superior. La página muestra cuántos equipos se crearán. Por ejemplo, con 94 alumnos y 2 alumnos por equipo, se crean 47 equipos. Si el número es mayor que el número de alumnos inscritos, aparece un mensaje de error. Introduce un número más pequeño.
 
    ![Número de alumnos por equipo y número resultante de equipos](assets/Group-Team-submission-and-rubric-based-assessments-image19.png "Alumnos por equipo")
 
@@ -303,11 +301,11 @@ Como instructor, puede crear equipos para cada instancia de un curso que tenga u
 
    ![Mensaje de error para un valor mayor que el número de alumnos inscritos](assets/Group-Team-submission-and-rubric-based-assessments-image20.png "Mensaje de error")
 
-1. Seleccione **Crear equipos**. Los equipos aparecen en la pestaña **Equipos**.
+4. Seleccione **Crear equipos**. Los equipos aparecen en la pestaña **Equipos**.
 
    ![Pestaña Equipos con los equipos creados](assets/Group-Team-submission-and-rubric-based-assessments-image21.png "Equipos creados")
 
-1. Confirme y guarde. Los equipos aparecen en la pestaña **Equipos**.
+5. Confirme y guarde. Los equipos aparecen en la pestaña **Equipos**.
 
 La regla solo se aplica a los alumnos no asignados que seleccione. Para reagrupar a todos, elimine primero los equipos existentes. Los alumnos vuelven a la lista sin asignar.
 
@@ -322,66 +320,58 @@ Seleccione **Eliminar equipos**. Todos los alumnos vuelven a la lista sin asigna
 ### Crea un solo equipo
 
 1. Seleccione los alumnos no asignados que desea incluir en el equipo.
-
-1. Seleccione **Acción** > **Formar un solo equipo**. Se crea un equipo con el número especificado de alumnos.
+2. Seleccione **Acción** > **Formar un solo equipo**. Se crea un equipo con el número especificado de alumnos.
 
    ![Formar una sola opción de equipo](assets/Group-Team-submission-and-rubric-based-assessments-image24.png "Formar un solo equipo")
 
-1. Salva al equipo. Un equipo necesita al menos un alumno, que puede pertenecer a un solo equipo en la instancia.
-
-1. Repita los pasos para crear equipos uno a uno.
+3. Salva al equipo. Un equipo necesita al menos un alumno, que puede pertenecer a un solo equipo en la instancia.
+4. Repita los pasos para crear equipos uno a uno.
 
 ### Añadir alumnos a un equipo existente
 
 1. Seleccione los alumnos no asignados que desea añadir.
-
-1. Elija asignarlos a un equipo existente y, a continuación, seleccione el equipo.
+2. Elija asignarlos a un equipo existente y, a continuación, seleccione el equipo.
 
    ![Asignar alumnos no asignados a un equipo existente](assets/Group-Team-submission-and-rubric-based-assessments-image25.png "Asignar a un equipo existente")
 
-1. Confirme su elección. Seleccione **Asignar alumno**.
+3. Confirme su elección. Seleccione **Asignar alumno**.
 
 ### Mover o eliminar alumnos
 
 1. Abra la pestaña **Equipos** y, a continuación, expanda un equipo para ver sus miembros.
-
-1. Seleccione los alumnos que desea mover.
+2. Seleccione los alumnos que desea mover.
 
    ![Miembros del equipo seleccionados para mover](assets/Group-Team-submission-and-rubric-based-assessments-image26.png "Mover alumnos")
 
-1. Elija moverlos y, a continuación, seleccione el equipo de destino.
-
-1. Para eliminar a un alumno de un equipo, seleccione al alumno y elimínelo. El alumno vuelve a la lista sin asignar.
+3. Elija moverlos y, a continuación, seleccione el equipo de destino.
+4. Para eliminar a un alumno de un equipo, seleccione al alumno y elimínelo. El alumno vuelve a la lista sin asignar.
 
 Cuando a un equipo no le quedan alumnos, el equipo se elimina automáticamente.
 
 ### Cambiar el nombre de un equipo
 
 1. En la pestaña **Equipos**, selecciona el equipo y luego elige cambiarle el nombre.
-
-1. Seleccione **Acción** > **Cambiar nombre**.
+2. Seleccione **Acción** > **Cambiar nombre**.
 
    ![Cambiar nombre de opción en el menú Acción](assets/Group-Team-submission-and-rubric-based-assessments-image27.png "Cambiar nombre de opción")
 
-1. Escriba un nombre único, como Alpha de equipo.
+3. Escriba un nombre único, como Alpha de equipo.
 
    ![Cuadro de diálogo Cambiar nombre de equipo](assets/Group-Team-submission-and-rubric-based-assessments-image28.png "Cuadro de diálogo Cambiar nombre de equipo")
 
-1. Seleccione **Cambiar nombre del equipo**.
+4. Seleccione **Cambiar nombre del equipo**.
 
 Los nombres no se pueden repetir y no se puede utilizar el formato generado por el sistema, como Team-1.
 
-### Eliminar equipos
+### Eliminar un equipo
 
 1. En la pestaña **Equipos**, selecciona uno o más equipos.
-
-1. Seleccione **Acción** > **Eliminar**.
-
-1. Seleccione **Eliminar equipo**.
+2. Seleccione **Acción** > **Eliminar**.
+3. Seleccione **Eliminar equipo**.
 
    ![Cuadro de diálogo Eliminar confirmación de equipo](assets/Group-Team-submission-and-rubric-based-assessments-image29.png "Eliminar equipo")
 
-1. Confirme. Los alumnos de los equipos eliminados vuelven a la lista sin asignar.
+4. Confirme. Los alumnos de los equipos eliminados vuelven a la lista sin asignar.
 
 ### Gestionar inscripciones tardías y cancelaciones de inscripciones
 
@@ -391,19 +381,25 @@ Los nombres no se pueden repetir y no se puede utilizar el formato generado por 
 
 ### Resolución de problemas
 
-**No puede seleccionar un equipo ni mover a sus miembros.** Un equipo se bloquea después de su primer envío y el bloqueo se aplica a todos los módulos del equipo de la instancia. Para desbloquear el equipo, anule el envío. Ver **Evaluar y cancelar el envío de envíos de equipo**.
+**No se puede seleccionar un equipo ni mover a sus miembros.**
+Un equipo se bloquea después de su primer envío y el bloqueo se aplica a todos los módulos del equipo de la instancia. Para desbloquear el equipo, anule el envío. Ver **Evaluar y cancelar el envío de envíos de equipo**.
 
-**No se puede cambiar el nombre de un equipo.** El nombre ya está en uso o coincide con el formato generado por el sistema. Escriba un nombre diferente.
+**No se puede cambiar el nombre de un equipo.**
+El nombre ya está en uso o coincide con el formato generado por el sistema. Escriba un nombre diferente.
 
-**Aparece un error al crear equipos.** Un equipo no puede tener más de 100 miembros. Reducir el número de miembros por equipo.
+**Aparece un error al crear equipos.**
+Un equipo no puede tener más de 100 miembros. Reducir el número de miembros por equipo.
 
-**No se puede abrir Administración de equipos para una instancia.** Es posible que se esté ejecutando la creación automática de equipos. Access regresa cuando finaliza.
+**No se puede abrir Administración de equipos para una instancia.**
+Es posible que se esté ejecutando la creación automática de equipos. Access regresa cuando finaliza.
 
-**Se rechaza la operación de guardar y se vuelve a cargar la página.** Otro instructor o el trabajo automático guardado cambia primero. Revise los equipos actualizados y luego rehaga el cambio.
+**Se rechaza la operación de guardar y se vuelve a cargar la página.**
+Otro instructor o el trabajo automático guardado cambia primero. Revise los equipos actualizados y luego rehaga el cambio.
 
-**Desapareció un equipo.** Un equipo sin alumnos se elimina automáticamente.
+**Desapareció un equipo.**
+Un equipo sin alumnos se elimina automáticamente.
 
-## Evaluar y cancelar el envío de envíos de equipo
+## Evaluar y cancelar el envío de envíos de equipo {#evaluate-unsubmit-team-submissions}
 
 Revisar el archivo enviado de un equipo, completar el plan de evaluación, aprobar o rechazar el trabajo, o cancelar el envío para que el equipo pueda volver a enviarlo.
 
@@ -414,30 +410,24 @@ Los equipos que se formaron automáticamente se pueden editar de la misma manera
 ### Buscar un envío
 
 1. En la aplicación del instructor, abre el área de envíos y, a continuación, selecciona **Envíos del equipo**. Seleccione **envíos individuales** para módulos de un solo alumno.
-
-1. Para buscar un módulo, busque por nombre de sesión o módulo.
-
-1. Seleccione el nombre del módulo.
+2. Para buscar un módulo, busque por nombre de sesión o módulo.
+3. Seleccione el nombre del módulo.
 
    ![Lista de módulos en el área de envíos](assets/Group-Team-submission-and-rubric-based-assessments-image35.png "Lista de módulos")
 
-1. Para reducir la lista, filtre por estado: **Envío pendiente**, **Revisión pendiente**, **Aprobado**, **Rechazado** o **Completado**.
-
-1. Para ver los miembros del equipo, expanda el equipo. Se muestran los nombres y las direcciones de correo electrónico, y el alumno que envió el archivo tiene una etiqueta **Remitente**.
-
-1. Para descargar el archivo enviado, seleccione la opción de descarga para el equipo.
+4. Para reducir la lista, filtre por estado: **Envío pendiente**, **Revisión pendiente**, **Aprobado**, **Rechazado** o **Completado**.
+5. Para ver los miembros del equipo, expanda el equipo. Se muestran los nombres y las direcciones de correo electrónico, y el alumno que envió el archivo tiene una etiqueta **Remitente**.
+6. Para descargar el archivo enviado, seleccione la opción de descarga para el equipo.
 
 ### Evaluar un envío
 
 1. Buscar el equipo con el estado **Revisión pendiente**.
-
-1. Abra el archivo enviado y revise el contenido.
-
-1. Seleccione **Acción** > **Evaluar**.
+2. Abra el archivo enviado y revise el contenido.
+3. Seleccione **Acción** > **Evaluar**.
 
    ![Opción Evaluar en el menú Acción](assets/Group-Team-submission-and-rubric-based-assessments-image36.png "Opción Evaluar")
 
-1. Completar el plan de evaluación:
+4. Completar el plan de evaluación:
 
    * Responde a todas las preguntas que quieras.
    * Para preguntas objetivas, seleccione una opción. Con la puntuación basada en criterios, la puntuación se actualiza a medida que se selecciona.
@@ -446,17 +436,17 @@ Los equipos que se formaron automáticamente se pueden editar de la misma manera
 
    ![Plan de evaluación con preguntas objetivas y subjetivas](assets/Group-Team-submission-and-rubric-based-assessments-image37.png "Plan de evaluación")
 
-1. Si el módulo requiere la aprobación del revisor, seleccione **Aprobar** o **Rechazar**. Añade un comentario cuando lo rechaces, para que el equipo sepa qué solucionar.
+5. Si el módulo requiere la aprobación del revisor, seleccione **Aprobar** o **Rechazar**. Añade un comentario cuando lo rechaces, para que el equipo sepa qué solucionar.
 
    ![Opciones de aprobación y rechazo](assets/Group-Team-submission-and-rubric-based-assessments-image38.png "Aprobar o rechazar")
 
-1. Si el módulo utiliza la puntuación manual, introduzca la puntuación general.
+6. Si el módulo utiliza la puntuación manual, introduzca la puntuación general.
 
    ![Campo de puntuación global para la puntuación manual](assets/Group-Team-submission-and-rubric-based-assessments-image39.png "Puntuación general")
 
    **Opcional**: Escriba una nota privada seleccionando el botón de alternancia **Agregar una nota privada al marcador**. Una nota privada solo está visible para los instructores asignados a la instancia. Los alumnos no pueden verlo, incluso cuando selecciona **Mostrar comentario**.
 
-1. Envíe la evaluación. Seleccione **Enviar**. El estado del envío cambia a **Aprobado**.
+7. Envíe la evaluación. Seleccione **Enviar**. El estado del envío cambia a **Aprobado**.
 
    ![Opción Enviar para la evaluación](assets/Group-Team-submission-and-rubric-based-assessments-image40.png "Enviar evaluación")
 
@@ -475,22 +465,19 @@ Al seleccionar el resultado de la evaluación, se muestran los parámetros de ev
 ## Revisar o cambiar una evaluación
 
 1. Buscar un equipo con el estado **Rechazado**.
-
-1. Para abrir la evaluación finalizada, seleccione **Ver evaluación**.
-
-1. Para volver a evaluar, seleccione la opción Volver a evaluar y envíe los cambios. Puede hacer esto solo para envíos rechazados. **No se pueden cambiar los envíos aprobados**.
+2. Para abrir la evaluación finalizada, seleccione **Ver evaluación**.
+3. Para volver a evaluar, seleccione la opción Volver a evaluar y envíe los cambios. Puede hacer esto solo para envíos rechazados. **No se pueden cambiar los envíos aprobados**.
 
 ### Cancelar el envío
 
 Anule el envío de un envío cuando el equipo necesite enviarlo de nuevo, cuando la evaluación deba comenzar de nuevo o cuando necesite cambiar un equipo bloqueado. En el caso de un envío individual, también puede utilizar esta opción para corregir una evaluación introducida para el alumno incorrecto.
 
 1. Busque un equipo o alumno que tenga un envío.
-
-1. Seleccione **Anular envío**.
+2. Seleccione **Anular envío**.
 
    ![Opción de no envío para un envío](assets/Group-Team-submission-and-rubric-based-assessments-image43.png "Opción de no envío")
 
-1. Escriba sus comentarios y, a continuación, seleccione **No enviar envío**.
+3. Escriba sus comentarios y, a continuación, seleccione **No enviar envío**.
 
    ![Anular envío: cuadro de diálogo con un campo de comentarios](assets/Group-Team-submission-and-rubric-based-assessments-image44.png "Anular envío: cuadro de diálogo")
 

@@ -7,9 +7,9 @@ exl-id: c5257796-0afa-4021-bd17-d3f1e9a86948
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: f752ede2a7b2980bad014fcbcaa2d7028d695321
+source-git-commit: f087a34e49c4bb160e5a92797415abc637ff5934
 workflow-type: tm+mt
-source-wordcount: '12311'
+source-wordcount: '12319'
 ht-degree: 47%
 ---
 # Crear, modificar y publicar cursos
@@ -151,7 +151,7 @@ Después de activar el libro de calificaciones, agregue sus módulos de contenid
 >
 >La escala de puntuación no tiene por qué coincidir en todos los tipos de entrega. Una sesión de clase con una puntuación de 100 y un módulo SCORM con una puntuación de 10 pueden coexistir en el mismo libro de calificaciones. La fórmula normaliza cada contribución automáticamente.
 
-### Añadir un módulo de envío basado en equipo en Adobe Learning Manager
+### Añadir un módulo de envío basado en equipo en Adobe Learning Manager {#add-team-based-submission-module}
 
 Añade un módulo de envío de archivos basado en el equipo para que un miembro del equipo pueda cargar un archivo para todo el equipo y elegir cómo se revisa y se puntualiza.
 
@@ -160,33 +160,27 @@ Un módulo de envío de archivos basado en el equipo permite a un alumno enviar 
 ### Añadir el módulo a un curso
 
 1. Inicie sesión en Adobe Learning Manager como autor.
-
-1. En la aplicación de autor, cree un curso o abra uno no publicado.
-
-1. Añada un nuevo módulo de actividad.
-
-1. Seleccione el tipo de actividad de envío de archivos.
-
-1. Seleccione la opción basada en el equipo. La opción individual es el módulo de envío de archivos anterior para alumnos individuales.
+2. En la aplicación de autor, cree un curso o abra uno no publicado.
+3. Añada un nuevo módulo de actividad.
+4. Seleccione el tipo de actividad de envío de archivos.
+5. Seleccione la opción basada en el equipo. La opción individual es el módulo de envío de archivos anterior para alumnos individuales.
 
    ![](assets/Group-Team-submission-and-rubric-based-assessments-image4.png)
 
-1. Seleccione el instructor o instructores.
-
-1. Establezca la duración del módulo.
+6. Seleccione el instructor o instructores.
+7. Establezca la duración del módulo.
 
 Un curso puede tener módulos de envío individual y basado en equipo juntos. Todos los módulos basados en equipo de una instancia de curso comparten los mismos equipos.
 
 ### Elegir las opciones de revisión y puntuación
 
 1. Abra el módulo de envío de archivos basado en el equipo.
-
-1. Elija si **Se requiere la aprobación del revisor**.
+2. Elija si **Se requiere la aprobación del revisor**.
 
    * Si la activa, un instructor debe aprobar o rechazar cada envío antes de que finalice el módulo.
    * Si la desactiva, el módulo se completa para todos los miembros del equipo en cuanto el equipo realiza el envío.
 
-1. Elija un método de puntuación:
+3. Elija un método de puntuación:
 
    * Seleccione la puntuación manual para permitir que el instructor introduzca una puntuación global.
    * Seleccione la puntuación basada en criterios para calcular la puntuación a partir de los puntos de cada opción del plan de evaluación. Este método requiere un plan de evaluación.
@@ -206,10 +200,8 @@ Un plan de evaluación es el conjunto de preguntas que los instructores utilizan
 #### Activar el plan de evaluación
 
 1. Activar el plan de evaluación.
-
-1. Introduzca una descripción de la evaluación.
-
-1. Elija si los alumnos pueden ver el plan de evaluación antes de enviarlo. Esta opción está desactivada de forma predeterminada. Los alumnos ven la descripción de la evaluación y la descripción de cada criterio. No ven las opciones de respuesta, los puntos ni el grosor.
+2. Introduzca una descripción de la evaluación.
+3. Elija si los alumnos pueden ver el plan de evaluación antes de enviarlo. Esta opción está desactivada de forma predeterminada. Los alumnos ven la descripción de la evaluación y la descripción de cada criterio. No ven las opciones de respuesta, los puntos ni el grosor.
 
    ![Configuración del plan de evaluación para un módulo de envío de archivos](assets/Group-Team-submission-and-rubric-based-assessments-image6.png "Configuración del plan de evaluación")
 
@@ -221,7 +213,7 @@ Puede añadir hasta 100 parámetros de evaluación. Cada parámetro es objetivo 
 
    ![Definir la opción de parámetros con el campo Parámetro/Pregunta](assets/Group-Team-submission-and-rubric-based-assessments-image7.png "Definir parámetros")
 
-1. Seleccione el tipo de parámetro:
+2. Seleccione el tipo de parámetro:
 
    * **Objetivo:** El instructor selecciona entre las opciones de respuesta. Añada las opciones.
 
@@ -231,18 +223,15 @@ Puede añadir hasta 100 parámetros de evaluación. Cada parámetro es objetivo 
 
      ![Parámetro subjetivo con respuesta descriptiva](assets/Group-Team-submission-and-rubric-based-assessments-image9.png "Parámetro subjetivo")
 
-1. Para un parámetro de objetivo con puntuación basada en criterios, introduzca puntos de número entero para cada opción. Se permiten números negativos. Cada opción necesita un valor de punto.
-
-1. Elija los ajustes de parámetro:
+3. Para un parámetro de objetivo con puntuación basada en criterios, introduzca puntos de número entero para cada opción. Se permiten números negativos. Cada opción necesita un valor de punto.
+4. Elija los ajustes de parámetro:
 
    * **Obligatorio:** El instructor debe responder al parámetro. Los parámetros que no son necesarios muestran una etiqueta opcional al instructor.
    * **Permitir comentarios del revisor:** El instructor puede agregar comentarios al parámetro. Esta opción sólo aparece para parámetros de objetivo.
 
-1. Para permitir que los instructores añadan un comentario para todo el plan de evaluación, active los comentarios generales.
-
-1. Repita para cada pregunta.
-
-1. Seleccione **Guardar**.
+5. Para permitir que los instructores añadan un comentario para todo el plan de evaluación, active los comentarios generales.
+6. Repita para cada pregunta.
+7. Seleccione **Guardar**.
 
 >[!NOTE]
 >
@@ -320,29 +309,25 @@ La creación automática de equipos actúa como reserva cuando los instructores 
 
 El curso debe incluir un módulo de envío basado en el equipo. Cada instancia necesita una fecha de inicio.
 
-## Definir las reglas del equipo para un curso
+### Definir las reglas del equipo para un curso
 
 1. En la aplicación del autor, abra un curso que tenga un módulo de envío basado en el equipo.
-
-1. Abra la configuración del curso y, a continuación, busque la configuración **Formación automática del equipo para envíos de equipos**. Solo aparece cuando el curso tiene al menos un módulo de envío de archivos basado en el equipo.
-
-1. Seleccione **Habilitar**.
+2. Abra la configuración del curso y, a continuación, busque la configuración **Formación automática del equipo para envíos de equipos**. Solo aparece cuando el curso tiene al menos un módulo de envío de archivos basado en el equipo.
+3. Seleccione **Habilitar**.
 
    ![Habilitar opción para la formación automática de equipos en la configuración del curso](assets/Group-Team-submission-and-rubric-based-assessments-image10.png "Habilitar la formación automática de equipos")
 
-1. Revise la **programación de formación del equipo**. Si el administrador ha activado la configuración de la cuenta, muestra el número de días que ha establecido. Los equipos se crean muchos días antes de la fecha de inicio de la instancia.
-
-1. Opcional: Para cambiar el número de días de este curso, selecciona **Editar**, selecciona **Sí** en la advertencia y, a continuación, introduce un nuevo número.
+4. Revise la **programación de formación del equipo**. Si el administrador ha activado la configuración de la cuenta, muestra el número de días que ha establecido. Los equipos se crean muchos días antes de la fecha de inicio de la instancia.
+5. Opcional: Para cambiar el número de días de este curso, selecciona **Editar**, selecciona **Sí** en la advertencia y, a continuación, introduce un nuevo número.
 
    ![Advertencia mostrada al editar la programación de formación de equipo](assets/Group-Team-submission-and-rubric-based-assessments-image11.png "Advertencia de edición")
 
-1. Cambie el valor por otro diferente.
+6. Cambie el valor por otro diferente.
 
    ![Campo de valor de programación de formación de equipo](assets/Group-Team-submission-and-rubric-based-assessments-image12.png "Valor de programación de formación de equipo")
 
-1. Revise la **programación de formación del equipo**. Empieza por el valor de la cuenta. Para utilizar un plazo diferente, introduzca un nuevo número de días.
-
-1. Elige cómo formar equipos. Introduzca 1 o superior. Un equipo puede tener hasta 100 miembros.
+7. Revise la **programación de formación del equipo**. Empieza por el valor de la cuenta. Para utilizar un plazo diferente, introduzca un nuevo número de días.
+8. Elige cómo formar equipos. Introduzca 1 o superior. Un equipo puede tener hasta 100 miembros.
 
    * Seleccione **Miembros por equipo** e introduzca el número de alumnos por equipo.
 
@@ -352,7 +337,7 @@ El curso debe incluir un módulo de envío basado en el equipo. Cada instancia n
 
      ![Opción Número de equipos](assets/Group-Team-submission-and-rubric-based-assessments-image14.png "Número de equipos")
 
-1. Guarde los cambios y publique el curso.
+9. Guarde los cambios y publique el curso.
 
 >[!WARNING]
 >
@@ -360,29 +345,30 @@ El curso debe incluir un módulo de envío basado en el equipo. Cada instancia n
 
 ![Curso publicado con configuración automática de formación de equipos](assets/Group-Team-submission-and-rubric-based-assessments-image15.png "Configuración de cursos publicados")
 
-## Establecer la fecha de inicio de la instancia
+### Establecer la fecha de inicio de la instancia
 
 1. Abra la instancia del curso.
-
-1. Introduce una fecha de inicio y selecciona **Guardar**.
+2. Introduce una fecha de inicio y selecciona **Guardar**.
 
    ![Campo de fecha de inicio de instancia](assets/Group-Team-submission-and-rubric-based-assessments-image16.png "Fecha de inicio de instancia")
 
 Los equipos se crean a las 12:00 a.m. del día del plazo, en la zona horaria de la instancia. Por ejemplo, con un plazo de ejecución de 3 días, los equipos se crean a las 12:00 a. m. tres días antes de la fecha de inicio. La fecha de inicio solo establece este tiempo. No bloquea la inscripción.
 
-## Cambiar las reglas del equipo después de publicar
+### Cambiar las reglas del equipo después de publicar
 
 Puede cambiar la regla, **Miembros por equipo** o **Número de equipos** en cualquier momento. El cambio se aplica a todas las instancias, pero solo se hace efectivo cuando los equipos aún no se han creado. Los equipos que ya existen nunca se reagrupan.
 
-## Uso de cursos basados en equipo en rutas de aprendizaje
+### Uso de cursos basados en equipo en rutas de aprendizaje
 
 Los equipos pertenecen a la instancia del curso. Si añade un curso basado en el equipo a una ruta de aprendizaje, establezca el plazo y la fecha de inicio en la instancia del curso, no en la ruta de aprendizaje. Para ver cómo se dividen los alumnos, consulte Límites y configuración del equipo.
 
-## Resolución de problemas
+### Resolución de problemas
 
-**No se crearon equipos para una instancia.** Compruebe que la instancia tiene una fecha de inicio. La creación automática no se ejecuta sin una. Compruebe también que la formación de equipo automática está activada para el curso. No se han creado equipos para una instancia que comience pronto.
+No se crearon **equipos para una instancia.**
+Compruebe que la instancia tiene una fecha de inicio. La creación automática no se ejecuta sin una. Compruebe también que la formación de equipo automática está activada para el curso. No se han creado equipos para una instancia que comience pronto.
 
-**No se encuentra la configuración de nivel de curso.** La configuración solo aparece cuando el curso tiene al menos un módulo basado en equipo. Agregue uno antes de publicar.
+**No se encuentra la configuración de nivel de curso.**
+La configuración solo aparece cuando el curso tiene al menos un módulo basado en equipo. Agregue uno antes de publicar.
 
 **Cambiaste las reglas, pero los equipos no cambiaron.** Las reglas solo se aplican si no se han creado equipos para la instancia. Para cambiar los equipos existentes, pida al instructor que los edite.
 

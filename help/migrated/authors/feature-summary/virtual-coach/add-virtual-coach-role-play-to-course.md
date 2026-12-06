@@ -6,13 +6,15 @@ exl-id: c33ec5e4-0e96-4452-ada7-d48f9c71a123
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '926'
+source-wordcount: '969'
 ht-degree: 0%
 ---
 
 # Añadir un juego de roles de entrenador virtual a un curso
+
+## Información general
 
 Publish ofrece un juego de roles de instructor virtual como ayuda de trabajo y, a continuación, añádelo a un curso para que los alumnos puedan acceder a él como parte de un recorrido de aprendizaje estructurado.
 
@@ -65,6 +67,8 @@ Una vez publicada la ayuda de trabajo, agréguela a cualquier curso como módulo
 >[!NOTE]
 >
 >Cualquier cambio que realice en la ayuda de trabajo, incluidos los cambios en el contenido del juego de funciones, se reflejará automáticamente en todos los cursos a los que se haya agregado. Si el juego de roles forma parte de una evaluación formal, vuelva a publicar la ayuda de trabajo después de realizar cambios para que los alumnos vean la versión más reciente.
+>
+>Esto no se aplica a la puntuación de aprobado, los grosores de los temas, la relación conocimiento/estilo ni la opción de carga de presentación del alumno. Se bloquean una vez que se publica el juego de roles, por lo que la actualización de la ayuda de trabajo no puede cambiarlos. Vea [Configuración bloqueada después de publicar](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing) para obtener más información.
 
 ## Empaqueta Virtual Coach como parte de un recorrido de aprendizaje
 

@@ -1,9 +1,9 @@
 ---
 title: Visualizaciones en Report Builder
 description: Cree gráficos y paneles a partir de informes guardados en Adobe Learning Manager Report Builder para comparar grupos, detectar tendencias y compartir resultados.
-source-git-commit: 27a1b9f6669097ce85d1c4994537fb8cdf571abe
+source-git-commit: acea248d4250f987f6e8d69cdea9865b7dc33b9f
 workflow-type: tm+mt
-source-wordcount: '3975'
+source-wordcount: '4187'
 ht-degree: 0%
 ---
 
@@ -57,6 +57,37 @@ Elija el tipo de gráfico por la pregunta que desea responder.
 
 Cree un gráfico a partir de un informe guardado para ver de un vistazo los datos de inscripción, finalización o tiempo empleado. El gráfico se configura una vez y se extrae de los datos del informe cada vez que se abre.
 
+## Tiempo de carga y rendimiento del gráfico {#chart-load-time}
+
+### Cómo funciona la visualización {#how-visualization-works}
+
+Un gráfico se crea a partir de un informe de Report Builder y un tablero puede combinar gráficos de varios informes. Un informe debe cargarse correctamente para poder trazar su gráfico. Por lo tanto, el tiempo de carga del gráfico depende de los datos del informe, no sólo del gráfico.
+
+### Qué afecta al tiempo de carga del gráfico {#load-time-factors}
+
+Los siguientes factores se combinan para determinar el tiempo que tarda en cargarse un gráfico:
+
+* **Filtros aplicados.** Los filtros que reducen los datos procesados tienen el mayor efecto.
+* **Cantidad de datos en el informe.** Por ejemplo, el número de inscripciones, usuarios, grupos de usuarios o finalizaciones.
+* **Conjuntos de datos y columnas.** Número de conjuntos de datos y columnas específicas combinados en el informe.
+* **Complejidad del gráfico.** El número de dimensiones y medidas, recuentos diferenciados, promedios y gráficos dinámicos.
+
+### Donde los gráficos se cargan de forma fiable {#charts-expected-to-work}
+
+* Gráficos creados a partir de plantillas existentes o extendidos con campos relacionados lógicamente de conjuntos de datos que ya están en la plantilla.
+* Informes en los que los filtros, como un intervalo de fechas, reducen los datos procesados lo suficiente.
+
+### Donde los gráficos no pueden cargarse {#charts-may-not-work}
+
+* Los gráficos pueden agotar el tiempo de espera o no cargarse cuando el informe procesa un gran volumen de datos. Esto es más probable en plantillas que unen jerarquías de responsables, grupos de usuarios e inscripciones.
+* Se detiene una solicitud de gráfico que se ejecuta durante más tiempo que el límite de tiempo y el gráfico muestra un mensaje de error.
+
+### Mejorar el tiempo de carga del gráfico {#improve-load-time}
+
+* Restrinja el intervalo de fechas, como la fecha de inscripción, para que el informe abarque menos datos.
+* Agregue filtros, como grupo de usuarios, curso, objeto de aprendizaje o responsable, para reducir el volumen.
+* Reduce la complejidad. Utilice menos dimensiones y medidas por gráfico y evite combinar conjuntos de datos que no necesite.
+
 ### Antes de crear un gráfico {#before-you-create-chart}
 
 Confirme lo siguiente:
@@ -64,7 +95,7 @@ Confirme lo siguiente:
 * **Guarde el informe.** La opción para agregar un gráfico aparece en la página Report Builder después de guardar el informe.
 * **Usa tu propio informe.** Duplique un informe compartido para crear su propia copia y, a continuación, utilícelo para crear gráficos.
 * **Comprobar el tamaño.** No se puede trazar un informe con más de 10 millones de filas. No se traza un informe resumido con más de 10.000 puntos de datos. Consulte Límites del gráfico y del tablero.
-* **Optimizar los datos para su visualización.** Aplique los filtros adecuados en el nivel de informe o de gráfico para limitar la cantidad de datos trazados. El tiempo necesario para cargar un gráfico depende de factores como el volumen de datos del informe, el intervalo de fechas seleccionado y la combinación de conjuntos de datos y tablas que se utilizan en el informe. Los informes que procesan grandes volúmenes de datos o combinaciones complejas de conjuntos de datos pueden tardar más en cargarse o pueden agotarse. Si esto ocurre, restrinja los filtros o el intervalo de fechas e inténtelo de nuevo.
+* **Optimizar los datos para su visualización.** Aplique filtros de nivel de informe o de gráfico para limitar los datos trazados. Consulte [Rendimiento y tiempo de carga del gráfico](#chart-load-time).
 * **Conoce tus columnas.** El eje X (dimensión) y el eje Y (medida) del gráfico proceden de las columnas del informe. Para resumir el propio informe, use **Agrupar por** y agregados. Para obtener más información, consulte Aplicación de agregaciones y grupos.
 
 ### Configurar un gráfico {#configure-chart}

@@ -3,13 +3,15 @@ description: Descubre cómo funcionan los envíos de equipos y la evaluación ba
 jcr-language: en_us
 title: Rubinas y envíos de equipos en Adobe Learning Manager
 exl-id: fa22d160-770e-4a39-aa66-0f0c58eb1980
-source-git-commit: 4bd1adb286e70ba4b11f32b0f5a17c2f82485e56
+source-git-commit: f087a34e49c4bb160e5a92797415abc637ff5934
 workflow-type: tm+mt
-source-wordcount: '1759'
+source-wordcount: '1760'
 ht-degree: 0%
 ---
 
 # Envíos de equipos y evaluación en Adobe Learning Manager
+
+## Información general
 
 Muchos programas de capacitación dependen de dos cosas: los alumnos que colaboran en el trabajo real y los instructores que evalúan ese trabajo de forma coherente. Por ejemplo, un programa de incorporación de ventas podría pedir a los nuevos empleados que analizaran a un cliente en equipos pequeños. Un grupo de entrenadores revisa cada envío con los mismos estándares. Envíos de equipos y evaluación basada en rúbricas en programas de soporte de Adobe Learning Manager como este.
 
@@ -39,9 +41,9 @@ A continuación, los instructores dividen a los alumnos de cada instancia del cu
 
 Cualquier miembro del equipo puede cargar el archivo para el equipo y el instructor lo evalúa como un envío. El resultado se aplica a todos los miembros del equipo.
 
-## Cómo funciona la evaluación basada en la rúbrica
+## Cómo funciona un plan de evaluación
 
-Una rúbrica se denomina plan de evaluación en el módulo de envío de archivos. Cada módulo tiene como máximo un plan y no puede reutilizar un plan en otro módulo. El autor describe la evaluación y agrega criterios. Los instructores responden a cada parámetro de evaluación cuando evalúan un envío.
+Una rúbrica se denomina plan de evaluación en el módulo de envío de archivos. Cada módulo tiene como máximo un plan y no puede reutilizar un plan en otro módulo. El autor describe la evaluación y añade criterios. Los instructores responden a cada parámetro de evaluación cuando evalúan un envío.
 
 * Las preguntas del **parámetro de evaluación** tienen opciones de respuesta. Con la puntuación basada en parámetros, cada opción tiene puntos.
 * Las preguntas **Subjetivas** son preguntas abiertas. El instructor introduce una respuesta por escrito.
@@ -71,16 +73,16 @@ Opcionalmente, Adobe Learning Manager puede crear equipos automáticamente antes
 
 ## Cómo funciona la formación automática de equipos
 
-Los instructores pueden crear equipos manualmente. Si desea que Adobe Learning Manager cree equipos para usted, un administrador puede activar la formación de equipos automática para la cuenta y los autores luego establecer las reglas para cada curso. A continuación, Adobe Learning Manager crea equipos para cada instancia antes de que se inicie. La función no realiza ninguna acción a menos que el curso tenga un módulo de envío de archivos basado en el equipo y la instancia tenga una fecha de inicio.
+Los instructores pueden crear equipos manualmente. Si desea que Adobe Learning Manager cree equipos para usted, un administrador puede activar la formación de equipos automática para la cuenta y los autores pueden establecer las reglas de cada curso. A continuación, Adobe Learning Manager crea equipos para cada instancia antes de que se inicie. La función no realiza ninguna acción a menos que el curso tenga un módulo de envío de archivos basado en el equipo y la instancia tenga una fecha de inicio.
 
-**Cuándo se crean los equipos**
+**¿Cuándo se crean los equipos?**
 
 * Los equipos se crean una vez para cada instancia, a las 12:00 a.m. del día del plazo, en la zona horaria de la instancia. Con un plazo de ejecución de 3 días, los equipos se crean a las 12:00 a.m. tres días antes de la fecha de inicio.
 * La creación se produce antes de cualquier envío, no en el momento del envío.
 * No se ejecuta ningún trabajo de creación si la instancia no tiene fecha de inicio o si la fecha de inicio está más próxima que el plazo. A continuación, los instructores crean equipos manualmente.
 * Si la fecha de inicio se traslada más tarde, el trabajo se vuelve a programar.
 
-**Qué alumnos se incluyen**
+**Qué alumnos se incluyen?**
 
 * Solo los alumnos que están inscritos y que aún no están en un equipo cuando se ejecuta el trabajo.
 * Los alumnos que se inscriben más tarde permanecen sin asignar hasta que un instructor los añade.
@@ -96,7 +98,7 @@ Los instructores pueden crear equipos manualmente. Si desea que Adobe Learning M
   * Si no hay suficientes alumnos para formar un solo equipo completo, todos ellos forman un solo equipo.
   * Si algunos equipos ya existen y tienen menos miembros que el tamaño establecido, Adobe Learning Manager los rellena primero.
 
-  Con un tamaño de equipo de 5, uno o dos alumnos sobrantes se unen a los equipos existentes. Tres o cuatro alumnos restantes forman un nuevo equipo.
+  Con un tamaño de equipo de cinco, uno o dos alumnos sobrantes se unen a los equipos existentes. Tres o cuatro alumnos restantes forman un nuevo equipo.
 
   | Alumnos | Resultado con un tamaño de equipo de 5 | Razón |
   |---|---|---|
@@ -137,14 +139,11 @@ Para la puntuación, el autor elige la puntuación manual o la puntuación basad
 
 ## Qué sucede cuando un instructor retira el envío
 
-Al anular el envío, un instructor puede enviar un envío de vuelta para que el equipo pueda enviarlo de nuevo. Por ejemplo, puede que un equipo haya cargado un archivo incorrecto o que un miembro del equipo se haya ido y el equipo tenga que cambiar. Un instructor solo puede cancelar el envío cuando el curso aún no se ha completado para los integrantes del equipo.
+Al anular el envío, un instructor puede enviar un envío de vuelta para que el equipo pueda enviarlo de nuevo. Por ejemplo, puede que un equipo haya cargado un archivo incorrecto o que un miembro del equipo se haya ido y el equipo tenga que cambiar. Un instructor solo puede cancelar el envío si el curso aún no se ha completado para los integrantes del equipo.
 
 La anulación del envío implica lo siguiente:
 
 1. **El instructor retira** el envío e introduce comentarios. El módulo vuelve al estado de envío pendiente y el equipo se desbloquea. Los miembros del equipo reciben una notificación y un correo electrónico. No ven el envío o los comentarios anteriores.
-
-1. **El instructor edita el equipo, si es necesario.** Por ejemplo, el instructor elimina a un miembro que se ha ido.
-
-1. **Un miembro del equipo carga un nuevo archivo.** No se vuelve a enviar nada automáticamente. El nuevo archivo reemplaza al anterior.
-
-1. **Un instructor evalúa el nuevo envío.** La nueva evaluación sustituye a la anterior y Adobe Learning Manager no mantiene la anterior.
+2. **El instructor edita el equipo, si es necesario.** Por ejemplo, el instructor elimina a un miembro que se ha ido.
+3. **Un miembro del equipo carga un nuevo archivo.** No se vuelve a enviar nada automáticamente. El nuevo archivo reemplaza al anterior.
+4. **Un instructor evalúa el nuevo envío.** La nueva evaluación sustituye a la anterior y Adobe Learning Manager no mantiene la anterior.

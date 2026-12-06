@@ -3,10 +3,10 @@ user-guide-title: Guía del administrador de Adobe Learning Manager
 breadcrumb-title: Learning Manager
 user-guide-description: Documentación de Adobe Learning Manager
 nudge: true
-source-git-commit: f00d2be7e631c4c16cde39f504897731a12acd37
+source-git-commit: a5927951997c5901a39d8c8c040d9996eca4435f
 workflow-type: tm+mt
-source-wordcount: '1941'
-ht-degree: 32%
+source-wordcount: '1948'
+ht-degree: 31%
 ---
 
 # Guía del usuario de Adobe Learning Manager {#using}
@@ -14,7 +14,7 @@ ht-degree: 32%
 * [Guía del usuario de Adobe Learning Manager](user-guide.md)
 * {hide-from-toc}[Guía del usuario de Adobe Learning Manager](user-guide-redesign.md)
 * Introducción {#introduction}
-  * [Resumen de las nuevas funciones dic. 2026](whats-new.md)
+  * [Resumen de las nuevas funciones de diciembre de 2026](whats-new.md)
   * [Resumen de las nuevas funciones de agosto de 2026](whats-new-aug-2026.md)
   * [Resumen de las nuevas funciones de abril de 2026](whats-new-april-2026.md)
   * [Resumen de las nuevas funciones de octubre de 2025](/help/migrated/whats-new-october-2025.md)
@@ -67,6 +67,7 @@ ht-degree: 32%
     * [Campos activos](/help/migrated/administrators/feature-summary/active-fields.md)
   * [Habilitar Explorador de exámenes seguro](./administrators/feature-summary/safe-exam-browser.md)
   * [Añadir ubicaciones de clases](administrators/feature-summary/classroom.md)
+  * [Aprendizaje no conectado en Adobe Learning Manager](/help/migrated/administrators/feature-summary/non-logged-in-experience.md)
   * [Creación de instancias de cursos y rutas de aprendizaje](administrators/feature-summary/courses.md)
   * [Presentaciones de grupos (equipos) y evaluaciones basadas en rúbricas](/help/migrated/administrators/feature-summary/team-submissions-and-rubrics.md)
   * [Control de tiempo de acceso al módulo](/help/migrated/administrators/feature-summary/module-access-time-control.md)
@@ -88,7 +89,6 @@ ht-degree: 32%
       * [Información general](/help/migrated/administrators/feature-summary/experience-builder/customization-overview.md)
       * [Personalizar Experience Builder](/help/migrated/administrators/feature-summary/experience-builder/customization-experience-builder.md)
     * [Limitaciones y directrices de Experience Builder](/help/migrated/administrators/feature-summary/experience-builder/experience-builder-guidelines.md)
-    * [Experiencia sin sesión iniciada en Experience Builder](/help/migrated/administrators/feature-summary/experience-builder/non-logged-in-experience.md)
     * [Usar una dirección URL de menú que no haya iniciado sesión para el registro automático](/help/migrated/administrators/feature-summary/experience-builder/non-logged-in-menu-url-self-registration.md)
   * Configuración {#settings}
     * [Información general](/help/migrated/administrators/feature-summary/settings/settings-overview.md)
@@ -170,7 +170,6 @@ ht-degree: 32%
   * [Asignar aptitud con dominios de aptitudes](administrators/feature-summary/curation-skills.md)
   * [Extensibilidad nativa](administrators/feature-summary/native-extensibility.md)
   * [Inscripción múltiple](administrators/feature-summary/multiple-enrollment.md)
-  * [Experiencia sin inicio de sesión para alumnos](administrators/feature-summary/non-logged-in-experience-learners.md)
   * [Programas de aprendizaje](administrators/feature-summary/learning-programs.md)
   * [Terminología del producto](administrators/feature-summary/product-terminology.md)
 * Administrador de integración {#integration}
@@ -226,6 +225,7 @@ ht-degree: 32%
   * [Inicio de sesión de usuarios](authors/feature-summary/user-login.md)
   * [Biblioteca de contenido](authors/feature-summary/content-library.md)
   * [Crear, modificar y publicar cursos](authors/feature-summary/courses.md)
+  * [Crear un curso sin iniciar sesión](./authors/feature-summary/non-logged-in-course.md)
   * [Crear un curso con el Explorador de exámenes seguro](./authors/feature-summary/create-a-course-with-safe-exam-browser.md)
   * [Creación de una ruta de aprendizaje](/help/migrated/authors/feature-summary/create-learning-path.md)
   * [Catálogos](authors/feature-summary/catalogs.md)
@@ -311,6 +311,7 @@ ht-degree: 32%
   * [Iniciar sesión](learners/feature-summary/user-login.md)
   * [Configuración de perfil](learners/feature-summary/settings.md)
   * [Catálogos](learners/feature-summary/catalogs.md)
+  * [Explorar cursos en el catálogo público](../migrated/learners/feature-summary/non-logged-in-course-learners.md)
   * Mentor virtual {#virtualcoach}
     * [Practica un juego de roles con Virtual Coach](learners/feature-summary/virtual-coach/practice-role-play-with-virtual-coach.md)
     * [Conozca el informe de rendimiento de Virtual Coach](learners/feature-summary/virtual-coach/understand-virtual-coach-performance-report.md)

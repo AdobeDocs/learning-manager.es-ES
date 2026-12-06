@@ -2,15 +2,15 @@
 description: Desde la creación de contenido hasta experiencias en directo y bajo demanda, Adobe Learning Manager combina academias de marca, recorridos adaptativos y agentes de IA para ofrecer un aprendizaje personalizado que dé sus frutos.
 jcr-language: en_us
 title: Bienvenido a la documentación de Adobe Learning Manager
-exl-id: 482314a1-1cb1-4fb7-aa52-ee1969c5240a211121
+exl-id: 482314a1-1cb1-4fb7-aa52-ee1969c5240a2111211
 contentowner: saghosh
 hide: true
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: 1d3ece3eefea47e3f4da30579941f9069d2b4431
+source-git-commit: 8d5b4ef85fc756a8b5b76c03372efbda90b09cc9
 workflow-type: tm+mt
-source-wordcount: '1292'
+source-wordcount: '1193'
 ht-degree: 1%
 ---
 
@@ -36,7 +36,7 @@ Vaya directamente a los flujos de trabajo y conceptos que coinciden con lo que n
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <b><a href="/help/migrated/administrators/feature-summary/getting-started-admin.md" target="_blank" rel="referrer" title="Administrador">Administrador</a></b>
+                        Administrador
                     </p>
                     <p class="is-size-6">Configurar cuentas, usuarios, accesos y rutas de aprendizaje.</p>
                 </div>
@@ -59,7 +59,7 @@ Vaya directamente a los flujos de trabajo y conceptos que coinciden con lo que n
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <b><a href="/help/migrated/authors/feature-summary/getting-started-author.md" target="_blank" rel="referrer" title="Autor">Autor</a></b>
+                        Autor
                     </p>
                     <p class="is-size-6">Crea cursos, certificaciones, contenido y rutas de aprendizaje.</p>
                 </div>
@@ -82,7 +82,7 @@ Vaya directamente a los flujos de trabajo y conceptos que coinciden con lo que n
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <b><a href="/help/migrated/learners/feature-summary/getting-started-learner.md" target="_blank" rel="referrer" title="Administración">Alumno</a></b>
+                        Administración
                     </p>
                     <p class="is-size-6">Descubre, toma y realiza el seguimiento del aprendizaje asignado.</p>
                 </div>
@@ -105,7 +105,7 @@ Vaya directamente a los flujos de trabajo y conceptos que coinciden con lo que n
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <b><a href="/help/migrated/managers/feature-summary/getting-started-manager.md" target="_blank" rel="referrer" title="Responsable">Administrador</a></b>
+                        Responsable
                     </p>
                     <p class="is-size-6">Asigna formación y supervisa el progreso del equipo.</p>
                 </div>
@@ -128,7 +128,7 @@ Vaya directamente a los flujos de trabajo y conceptos que coinciden con lo que n
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <b><a href="/help/migrated/integration-admin/feature-summary/connectors.md" target="_blank" rel="referrer" title="Administrador de integración">Administrador de integración</a></b>
+                        Administrador de integración
                     </p>
                     <p class="is-size-6">Conecta sistemas, API, datos y flujos de trabajo.</p>
                 </div>
@@ -143,7 +143,7 @@ Vaya directamente a los flujos de trabajo y conceptos que coinciden con lo que n
 
 ## Comience su viaje de aprendizaje como administrador
 
-Desarrolla las habilidades que necesitas para configurar y administrar Adobe Learning Manager.
+Siga las rutas de aprendizaje guiadas en ALM Academy para configurar y administrar Adobe Learning Manager. Disponible para administradores. Los vínculos se abren en una nueva pestaña y es posible que haya que iniciar sesión.
 
 <div class="columns">
 
@@ -159,7 +159,7 @@ Desarrolla las habilidades que necesitas para configurar y administrar Adobe Lea
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="https://content.adobelearningmanageracademy.com/app/learner?accountId=98632&sdid=N7FDRBP4&mv=partner#/learningProgram/168917" target="_blank" rel="referrer" title="Gestión de cursos y contenidos">Administración de cursos y contenido</a>
+                        Gestión de cursos y contenidos
                     </p>
                     <p class="is-size-6">Aprende a crear, organizar y gestionar contenido de aprendizaje de forma eficaz con este recorrido de aprendizaje.</p>
                 </div>
@@ -180,7 +180,7 @@ Desarrolla las habilidades que necesitas para configurar y administrar Adobe Lea
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="https://content.adobelearningmanageracademy.com/app/learner?accountId=98632&sdid=NC5FR6Y3&mv=partner#/learningProgram/168919" target="_blank" rel="referrer" title="Portal y experiencia">Portal y experiencia</a>
+                        Portal y experiencia
                     </p>
                     <p class="is-size-6">Aprende a crear portales de marca personalizados y páginas de inicio atractivas para el público con Experience Builder.</p>
                 </div>
@@ -201,7 +201,7 @@ Desarrolla las habilidades que necesitas para configurar y administrar Adobe Lea
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="https://content.adobelearningmanageracademy.com/app/learner?accountId=98632&sdid=NGWGR372&mv=partner#/learningProgram/168920" target="_blank" rel="referrer" title="Administración y acceso">Administración y acceso</a>
+                        Administración y acceso
                     </p>
                     <p class="is-size-6">Aprende a estructurar funciones, gestionar permisos y establecer marcos de gobernanza.</p>
                 </div>
@@ -222,7 +222,7 @@ Desarrolla las habilidades que necesitas para configurar y administrar Adobe Lea
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="https://content.adobelearningmanageracademy.com/app/learner?accountId=98632&sdid=NLMHQYH1&mv=partner#/learningProgram/168921" target="_blank" rel="referrer" title="Reconocimiento y cumplimiento">Reconocimiento y cumplimiento</a>
+                        Reconocimiento y cumplimiento
                     </p>
                     <p class="is-size-6">Aprenda a configurar certificaciones de cumplimiento, diseñar certificados personalizados e insignias que celebren los logros de los alumnos.</p>
                 </div>
@@ -243,7 +243,7 @@ Desarrolla las habilidades que necesitas para configurar y administrar Adobe Lea
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="https://content.adobelearningmanageracademy.com/app/learner?accountId=98632&sdid=NQCJQTQZ&mv=partner#/learningProgram/168918" target="_blank" rel="referrer" title="Recorridos de experiencia de aprendizaje">Recorridos de la experiencia de aprendizaje</a>
+                        Recorridos de experiencia de aprendizaje
                     </p>
                     <p class="is-size-6">Aprende a organizar los cursos en rutas estructuradas y a automatizar las inscripciones mediante planes de aprendizaje.</p>
                 </div>
@@ -264,7 +264,7 @@ Desarrolla las habilidades que necesitas para configurar y administrar Adobe Lea
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="https://content.adobelearningmanageracademy.com/app/learner?accountId=98632&sdid=NV3KQPZY&mv=partner#/learningProgram/168922" target="_blank" rel="referrer" title="Informes y análisis">Informes y análisis</a>
+                        Informes y análisis
                     </p>
                     <p class="is-size-6">Aprende a transformar los paneles y los informes en decisiones significativas para los líderes.</p>
                 </div>
@@ -276,9 +276,13 @@ Desarrolla las habilidades que necesitas para configurar y administrar Adobe Lea
 
 </div>
 
-Elige cursos específicos para las capacidades clave o sigue rutas de aprendizaje guiadas. Los vínculos de la Academia se abren en una nueva pestaña y es posible que deba iniciar sesión.
 
-[**Explorar ALM Academy**](https://cdn.content.adobelearningmanageracademy.com/?sdid=PC1PQ72T&mv=partner)
+[!BADGE Explorar ALM Academy]{type=Informative url="https://cdn.content.adobelearningmanageracademy.com/?sdid=PC1PQ72T&mv=partner"}
+
+<!--
+[**Explore ALM Academy**](https://cdn.content.adobelearningmanageracademy.com/?sdid=PC1PQ72T&mv=partner)
+-->
+
 
 <!--
 <div style="margin-top: 1rem;">
@@ -293,6 +297,7 @@ Elige cursos específicos para las capacidades clave o sigue rutas de aprendizaj
 </div>
 -->
 
+
 ## Explorar Adobe Learning Manager
 
 Descubre las novedades, explora las funciones clave y desarrolla tus habilidades.
@@ -305,13 +310,15 @@ Descubre las novedades, explora las funciones clave y desarrolla tus habilidades
 
 <p><strong>Novedades de Adobe Learning Manager</strong>
     </p>
-    <p>Explora las funciones y actualizaciones más recientes de la versión de agosto de 2026.</p>
+    <p>Explora las funciones y actualizaciones más recientes de la versión de diciembre de 2026.</p>
+                <ul>
+                    <li><a href="/help/migrated/integration-admin/feature-summary/configure-alm-mcp-server.md">Model Context Protocol server for Learner Assistant</a></li>
+                    <li><a href="/help/migrated/administrators/feature-summary/report-builder-visualization.md">Gráficos y paneles de Report Builder</a></li>
+                    <li><a href="/help/migrated/administrators/feature-summary/insights-agent.md#create-a-report-from-an-insights-agent-answer">Informes de Insights Agent en Report Builder</a></li>
+                </ul>
                 <p>
-                    <a href="/help/migrated/whats-new.md">Resumen de nuevas características</a>
+                    <a href="/help/migrated/whats-new.md">Explorar todas las características</a> | <a href="/help/migrated/release-note/release-notes.md">Notas de la versión</a>
                 </p>
-                <p>
-                    <a href="/help/migrated/authors/feature-summary/content-composer/content-composer-help.md">Compositor de contenido (beta)</a>
-    </p>
 
 
 </td>
@@ -337,7 +344,7 @@ Descubre las novedades, explora las funciones clave y desarrolla tus habilidades
 
 </td>
    <td><img src="./help/assets/overview/learning-experience-new.png" alt="Comprobar las novedades" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover;">
-   <p><strong>Herramientas de administración</strong>
+   <p><strong>Personalizar plataforma</strong>
     </p>
    <p>
                     Experience Builder<br>
@@ -357,9 +364,13 @@ Descubre las novedades, explora las funciones clave y desarrolla tus habilidades
 </tbody>
 </table>
 
-Descubre cómo ALM puede ayudarte a crear, gestionar y ofrecer experiencias de aprendizaje atractivas. Regístrate hoy para una demostración personalizada.
+<!--
+Discover how ALM can help you create, manage, and deliver engaging learning experiences. Sign up for a personalized demo today.
+-->
 
-[**Registrarse**](https://business.adobe.com/es/resources/demo/adobe-learning-manager-lms.html?sdid=P79NQBSV&mv=partner#make-personalized-learning-the-new-normal)
+<!--
+[**Sign up**](https://business.adobe.com/es/resources/demo/adobe-learning-manager-lms.html?sdid=P79NQBSV&mv=partner#make-personalized-learning-the-new-normal)
+-->
 
 <!--
 <div>
@@ -374,8 +385,36 @@ Descubre cómo ALM puede ayudarte a crear, gestionar y ofrecer experiencias de a
 </div>
 -->
 
-## Recursos adicionales {#additional-resources}
+## Conecta con nosotros {#connect-with-us}
 
-- [Notas de la versión](/help/migrated/release-note/release-notes.md)
-- [Pregunta a la comunidad](https://community.adobe.com/adobe-learning-manager-466)
-- [Enviar comentarios](https://github.com/AdobeDocs/learning-manager.en/issues)
+<table style="table-layout: fixed; width: 100%;">
+  <tbody>
+    <tr style="border: 0;">
+      <td style="width: 15%; vertical-align: middle;">
+        <img src="ask-community-1.png"
+             alt="Pregunta a la comunidad"
+             style="width: 100%; object-fit: contain;">
+      </td>
+      <td style="width: 35%; vertical-align: middle;">
+        <p><strong>Pregunta a la comunidad</strong></p>
+        <p>Ponte en contacto con usuarios de Adobe Learning Manager, haz preguntas y comparte conocimientos.</p>
+        <p>
+          <a href="https://community.adobe.com/adobe-learning-manager-466">Visitar la comunidad</a>
+        </p>
+      </td>
+      <td style="width: 15%; vertical-align: middle;">
+        <img src="send-feedback-1.png"
+             alt="Enviar comentarios"
+             style="width: 100%; object-fit: contain;">
+      </td>
+      <td style="width: 35%; vertical-align: middle;">
+        <p><strong>Enviar comentarios</strong></p>
+        <p>Comparte sugerencias, informa sobre problemas de documentación y ayúdanos a mejorar el contenido.</p>
+        <p>
+          <a href="https://github.com/AdobeDocs/learning-manager.en/issues">Enviar comentarios</a>
+        </p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
