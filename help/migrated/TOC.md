@@ -3,9 +3,9 @@ user-guide-title: Guía del administrador de Adobe Learning Manager
 breadcrumb-title: Learning Manager
 user-guide-description: Documentación de Adobe Learning Manager
 nudge: true
-source-git-commit: a5927951997c5901a39d8c8c040d9996eca4435f
+source-git-commit: 4eebb1521dcc68588d33c9ed4e73b60566b058d7
 workflow-type: tm+mt
-source-wordcount: '1948'
+source-wordcount: '1952'
 ht-degree: 31%
 ---
 
@@ -179,6 +179,7 @@ ht-degree: 31%
   * [Manual de migración](integration-admin/feature-summary/migration-manual.md)
   * [Activador de cancelación/actualización de ALM-Workfront](integration-admin/feature-summary/alm-workfront-cancellation.md)
   * [Seguimiento de la asistencia mediante las vistas de grabación de Adobe Connect](integration-admin/feature-summary/track-attendance-through-adobe-connect.md)
+  * [Compatibilidad de Agent2Agent con ALM](integration-admin/feature-summary/a2a-support.md)
   * Conectores de Learning Manager {#connectors}
     * [Descripción general de conectores](integration-admin/feature-summary/connectors.md)
     * [Conector ADFS](integration-admin/feature-summary/adfs-connector.md)
