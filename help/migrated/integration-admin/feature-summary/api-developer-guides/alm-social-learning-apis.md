@@ -6568,7 +6568,7 @@ El administrador de integración administra los permisos y la autorización de l
 
 ## Recursos adicionales
 
-- [Manual del desarrollador](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual)
-- [Configuración y moderación de Admin Social Learning](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/social-learning-configurations-as-an-admin)
-- [Experiencia de aprendizaje social](https://experienceleague.adobe.com/en/docs/learning-manager/using/learner/social-learning-web-user)
+- [Manual del desarrollador](https://experienceleague.adobe.com/es/docs/learning-manager/using/integration/developer-manual)
+- [Configuración y moderación de Admin Social Learning](https://experienceleague.adobe.com/es/docs/learning-manager/using/admin/social-learning-configurations-as-an-admin)
+- [Experiencia de aprendizaje social](https://experienceleague.adobe.com/es/docs/learning-manager/using/learner/social-learning-web-user)
 - [Elija la referencia de API de la región de cuenta](#api-reference)

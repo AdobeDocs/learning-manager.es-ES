@@ -3708,11 +3708,11 @@ No. Devuelve las asociaciones de cuentas, no la prueba de identidad ni la autori
 
 Sigue desarrollando tu integración con estos recursos de Adobe Learning Manager:
 
-- [Manual del desarrollador: autenticación, modelos de API, parámetros y ejemplos](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual).
+- [Manual del desarrollador: autenticación, modelos de API, parámetros y ejemplos](https://experienceleague.adobe.com/es/docs/learning-manager/using/integration/developer-manual).
 - [Referencia de la API Swagger por región](#test-in-the-swagger-api-reference). Seleccione el rol que coincida con su aplicación.
-- [Agregar y administrar usuarios](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/user-management/add-users-user-groups).
-- [Configurar catálogos y uso compartido](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/catalogs).
-- [Crear cursos y configurar instancias](https://experienceleague.adobe.com/en/docs/learning-manager/using/authors/courses).
-- [Configurar interacción](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/gamification).
+- [Agregar y administrar usuarios](https://experienceleague.adobe.com/es/docs/learning-manager/using/admin/user-management/add-users-user-groups).
+- [Configurar catálogos y uso compartido](https://experienceleague.adobe.com/es/docs/learning-manager/using/admin/catalogs).
+- [Crear cursos y configurar instancias](https://experienceleague.adobe.com/es/docs/learning-manager/using/authors/courses).
+- [Configurar interacción](https://experienceleague.adobe.com/es/docs/learning-manager/using/admin/gamification).
 
 Para un error persistente, póngase en contacto con el servicio de asistencia de Adobe Learning Manager e indique el punto final, los ID de cuenta o registro afectados, el estado de la respuesta y los detalles del error censurado. No incluya nunca tokens de acceso ni secretos de cliente.

@@ -1411,11 +1411,11 @@ La API informa de que faltan registros como HTTP 400 con `code` `OBJECT_DOESNT_E
 
 Sigue desarrollando tu integración con estos recursos de Adobe Learning Manager:
 
-- [Manual del desarrollador: autenticación, modelos de API, parámetros y ejemplos](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual).
+- [Manual del desarrollador: autenticación, modelos de API, parámetros y ejemplos](https://experienceleague.adobe.com/es/docs/learning-manager/using/integration/developer-manual).
 - [Referencia de la API Swagger por región](#test-in-the-swagger-api-reference). Seleccione el rol que coincida con su aplicación.
-- [Crear y modificar aptitudes y niveles](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/skills-levels).
-- [Aptitudes y niveles para alumnos](https://experienceleague.adobe.com/en/docs/learning-manager/using/learner/skills-levels).
-- [Importar aptitudes desde orígenes externos](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/import-skills-external-sources).
-- [No se puede obtener una aptitud después de completar un curso](https://experienceleague.adobe.com/en/docs/learning-manager/using/knowledge-base/skill-not-achieved).
+- [Crear y modificar aptitudes y niveles](https://experienceleague.adobe.com/es/docs/learning-manager/using/admin/skills-levels).
+- [Aptitudes y niveles para alumnos](https://experienceleague.adobe.com/es/docs/learning-manager/using/learner/skills-levels).
+- [Importar aptitudes desde orígenes externos](https://experienceleague.adobe.com/es/docs/learning-manager/using/admin/import-skills-external-sources).
+- [No se puede obtener una aptitud después de completar un curso](https://experienceleague.adobe.com/es/docs/learning-manager/using/knowledge-base/skill-not-achieved).
 
 Para un error persistente, póngase en contacto con el servicio de asistencia de Adobe Learning Manager e indique el punto final, los ID de cuenta y registro afectados, el estado de la respuesta y los detalles del error censurado. No incluya nunca tokens de acceso ni secretos de cliente.

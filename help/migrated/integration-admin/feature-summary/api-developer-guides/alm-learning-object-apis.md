@@ -4719,17 +4719,17 @@ No. Son ficticios. Descubre ID de cuenta reales a través de los terminales enum
 - [Referencia de la API EU Swagger](https://learningmanagereu.adobe.com/docs/primeapi/v2/)
 - [Referencia de API APAC Swagger](https://learningmanagerapac.adobe.com/docs/primeapi/v2/)
 - [Referencia de la API France Swagger](https://learningmanagerfr.adobe.com/docs/primeapi/v2/)
-- [Manual de desarrolladores de aplicaciones](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual)
+- [Manual de desarrolladores de aplicaciones](https://experienceleague.adobe.com/es/docs/learning-manager/using/integration/developer-manual)
 
 Utilice el host regional asignado a la cuenta para las solicitudes de autorización y de API. Seleccione la función requerida en la referencia y consulte la operación exacta, el modelo y los valores permitidos antes de añadir un nuevo flujo de trabajo.
 
 ### Configuración del producto y experiencia del alumno
 
-- [Crear, modificar y publicar cursos](https://experienceleague.adobe.com/en/docs/learning-manager/using/authors/courses)
-- [Crear instancias de cursos, inscribir alumnos y configurar comentarios](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/courses)
-- [Crear y administrar certificaciones](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/certifications)
-- [Administrar catálogos y uso compartido](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/catalogs)
-- [Cursos de alumnos, cambio de instancias y clasificaciones](https://experienceleague.adobe.com/en/docs/learning-manager/using/learner/courses)
-- [Configurar formularios de comentarios de L1 reutilizables](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/l1-feedback-form)
+- [Crear, modificar y publicar cursos](https://experienceleague.adobe.com/es/docs/learning-manager/using/authors/courses)
+- [Crear instancias de cursos, inscribir alumnos y configurar comentarios](https://experienceleague.adobe.com/es/docs/learning-manager/using/admin/courses)
+- [Crear y administrar certificaciones](https://experienceleague.adobe.com/es/docs/learning-manager/using/admin/certifications)
+- [Administrar catálogos y uso compartido](https://experienceleague.adobe.com/es/docs/learning-manager/using/admin/catalogs)
+- [Cursos de alumnos, cambio de instancias y clasificaciones](https://experienceleague.adobe.com/es/docs/learning-manager/using/learner/courses)
+- [Configurar formularios de comentarios de L1 reutilizables](https://experienceleague.adobe.com/es/docs/learning-manager/using/admin/l1-feedback-form)
 
 Estas páginas de productos describen la configuración de la interfaz de usuario y las experiencias compatibles. No añaden métodos, permisos, campos grabables ni parámetros de solicitud a una operación de API. Utilice el punto final de esta guía y las reglas de solicitud específicas de la función al conectar esas experiencias a su aplicación.

@@ -165,7 +165,7 @@ Para una simple prueba de módulo asignado, use la [carga de finalización](#com
 
 Los `result.response` opcionales, los metadatos descriptivos y las extensiones personalizadas siguen siendo útiles en las instrucciones recuperadas incluso cuando no se representan como columnas de transcripción dedicadas. No se comprometa a que cada clave personalizada se convierta en una interfaz de usuario o una columna de informe de ALM independientes.
 
-Consulta [xAPI en Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/xapi) para obtener información sobre el flujo de trabajo de configuración de productos e informes.
+Consulta [xAPI en Learning Manager](https://experienceleague.adobe.com/es/docs/learning-manager/using/admin/xapi) para obtener información sobre el flujo de trabajo de configuración de productos e informes.
 
 ## Autenticación, regiones y encabezados de solicitud
 
@@ -2579,9 +2579,9 @@ No. Al omitir o vaciar stateId, se selecciona la eliminación de la colección p
 
 ## Recursos adicionales
 
-- [Configuración e informes de xAPI de ALM](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/xapi).
+- [Configuración e informes de xAPI de ALM](https://experienceleague.adobe.com/es/docs/learning-manager/using/admin/xapi).
 - [Conceptos de estado y perfil de actividad](https://xapi.com/blog/deep-dive-state-activity/), con reglas de actualización/UUID de estado específicas de ALM explicadas en esta guía.
-- [Manual del desarrollador de ALM](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual), para el registro de la aplicación y la familia de API v2 independiente.
+- [Manual del desarrollador de ALM](https://experienceleague.adobe.com/es/docs/learning-manager/using/integration/developer-manual), para el registro de la aplicación y la familia de API v2 independiente.
 - [xAPI.com](https://xapi.com/) y [Información general para desarrolladores](https://xapi.com/developer-overview/).
 - [Sentencias 101](https://xapi.com/statements-101/).
 - [Definiciones de actividad](https://xapi.com/deep-dive-activity/).

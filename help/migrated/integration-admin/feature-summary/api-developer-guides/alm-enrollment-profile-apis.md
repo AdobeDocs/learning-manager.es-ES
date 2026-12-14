@@ -1404,9 +1404,9 @@ No. Un ID de perfil numérico sin pertenencia coincidente puede producir una lis
 
 ## Recursos adicionales
 
-- [Adobe Learning Manager Developer Manual](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual)
-- [Añadir y gestionar usuarios, incluidos perfiles de registro externos](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/user-management/add-users-user-groups)
-- [Resolver conflictos de registro de usuarios externos](https://experienceleague.adobe.com/en/docs/learning-manager/using/knowledge-base/register-issue-external-user)
+- [Adobe Learning Manager Developer Manual](https://experienceleague.adobe.com/es/docs/learning-manager/using/integration/developer-manual)
+- [Añadir y gestionar usuarios, incluidos perfiles de registro externos](https://experienceleague.adobe.com/es/docs/learning-manager/using/admin/user-management/add-users-user-groups)
+- [Resolver conflictos de registro de usuarios externos](https://experienceleague.adobe.com/es/docs/learning-manager/using/knowledge-base/register-issue-external-user)
 - [Elija su referencia regional de la API Swagger y pruebe una operación](#test-in-the-swagger-api-reference)
 
 Utilice la configuración de usuario externo del administrador para las tareas de perfil y abono, y la configuración de la aplicación del administrador de integración para concesiones y tokens de OAuth. Utilice la referencia de API de usuario independiente para operaciones de administración de usuarios adicionales; no suponga que estos puntos finales de perfil heredan sus parámetros o permisos.

@@ -124,7 +124,7 @@ El **Administrador** posee la configuración del canal.
 
 1. En la interfaz del administrador, seleccione **Configuración de canales** y habilite la función de canal.
 2. En la ficha **Canales**, seleccione **Agregar canal**. Especifique el nombre y la descripción del canal, elija **página web** o **página de confluencia**, e indique la dirección URL de origen.
-3. Para el contenido de Confluence Cloud, complete la configuración de autenticación de origen descrita en [Crear canales](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/create-channels). Mantenga los detalles de la autenticación de origen fuera de los ejemplos de API y los registros compartidos.
+3. Para el contenido de Confluence Cloud, complete la configuración de autenticación de origen descrita en [Crear canales](https://experienceleague.adobe.com/es/docs/learning-manager/using/admin/create-channels). Mantenga los detalles de la autenticación de origen fuera de los ejemplos de API y los registros compartidos.
 4. Establezca **Visible para los alumnos** para el canal deseado. Configurar **Sincronizar automáticamente** por separado; la visibilidad del alumno y la sincronización automática son configuraciones diferentes.
 5. Use **Probar ahora** para confirmar que el origen configurado produce vídeos y, a continuación, cree o guarde el canal.
 6. Si es necesario, configure el color del tema del canal, la frecuencia de rastreo y la profundidad de rastreo en **Mostrar configuración avanzada**. La interfaz de usuario admite una profundidad de rastreo máxima de 2; se trata de una configuración de rastreo de código fuente, no de una profundidad de inclusión de API.
@@ -1659,9 +1659,9 @@ Estas respuestas no proporcionan un valor summaryLabel. Cree la pantalla a parti
 
 ## Recursos adicionales
 
-- [Adobe Learning Manager Developer Manual](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual)
-- [Crear canales como administrador](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/create-channels)
-- [Descubre canales e interactúa con ellos como alumno](https://experienceleague.adobe.com/en/docs/learning-manager/using/learner/discover-and-engage-with-channels)
+- [Adobe Learning Manager Developer Manual](https://experienceleague.adobe.com/es/docs/learning-manager/using/integration/developer-manual)
+- [Crear canales como administrador](https://experienceleague.adobe.com/es/docs/learning-manager/using/admin/create-channels)
+- [Descubre canales e interactúa con ellos como alumno](https://experienceleague.adobe.com/es/docs/learning-manager/using/learner/discover-and-engage-with-channels)
 - [Referencia de la API US Swagger](https://learningmanager.adobe.com/docs/primeapi/v2/)
 - [Referencia de la API EU Swagger](https://learningmanagereu.adobe.com/docs/primeapi/v2/)
 - [Referencia de API APAC Swagger](https://learningmanagerapac.adobe.com/docs/primeapi/v2/)
