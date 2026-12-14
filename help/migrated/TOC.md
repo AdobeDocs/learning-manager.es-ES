@@ -3,10 +3,10 @@ user-guide-title: Guía del administrador de Adobe Learning Manager
 breadcrumb-title: Learning Manager
 user-guide-description: Documentación de Adobe Learning Manager
 nudge: true
-source-git-commit: 4eebb1521dcc68588d33c9ed4e73b60566b058d7
+source-git-commit: 934290904658ed253471222d2625873bc88d8bb5
 workflow-type: tm+mt
-source-wordcount: '1952'
-ht-degree: 31%
+source-wordcount: '2003'
+ht-degree: 30%
 ---
 
 # Guía del usuario de Adobe Learning Manager {#using}
@@ -175,6 +175,21 @@ ht-degree: 31%
 * Administrador de integración {#integration}
   * [Configurar el servidor ALM MCP](/help/migrated/integration-admin/feature-summary/configure-alm-mcp-server.md)
   * [Manual de desarrolladores de aplicaciones](/help/migrated/integration-admin/feature-summary/developer-manual.md)
+  * Guías de desarrollador de API {#api-dev-guides}
+    * [API de insignia de ALM](/help/migrated/integration-admin/feature-summary/api-developer-guides/alm-badge-apis.md)
+    * [API del catálogo de ALM](/help/migrated/integration-admin/feature-summary/api-developer-guides/alm-catalog-apis.md)
+    * [API de canal de ALM](/help/migrated/integration-admin/feature-summary/api-developer-guides/alm-channel-apis.md)
+    * [API de perfil de inscripción ALM](/help/migrated/integration-admin/feature-summary/api-developer-guides/alm-enrollment-profile-apis.md)
+    * [API de aprendizaje externas de ALM](/help/migrated/integration-admin/feature-summary/api-developer-guides/alm-external-learning-apis.md)
+    * [API de objetos de aprendizaje ALM](/help/migrated/integration-admin/feature-summary/api-developer-guides/alm-learning-object-apis.md)
+    * [API de oficina administradas de ALM](/help/migrated/integration-admin/feature-summary/api-developer-guides/alm-managed-office-apis.md)
+    * [API diversas de ALM](/help/migrated/integration-admin/feature-summary/api-developer-guides/alm-misc-apis.md)
+    * [API de criterios de recomendación de ALM](/help/migrated/integration-admin/feature-summary/api-developer-guides/alm-recommendation-criteria-apis.md)
+    * [API de habilidades de ALM](/help/migrated/integration-admin/feature-summary/api-developer-guides/alm-skill-apis.md)
+    * [API de aprendizaje social de ALM](/help/migrated/integration-admin/feature-summary/api-developer-guides/alm-social-learning-apis.md)
+    * [API de usuario de ALM](/help/migrated/integration-admin/feature-summary/api-developer-guides/alm-user-apis.md)
+    * [API de grupo de usuarios de ALM](/help/migrated/integration-admin/feature-summary/api-developer-guides/alm-user-group-apis.md)
+    * [ALM xAPIs](/help/migrated/integration-admin/feature-summary/api-developer-guides/alm-xapis.md)
   * [Integración del Asistente del alumno con iFrame](/help/migrated/integration-admin/feature-summary/learner-assistant-integration-embed-iframe.md)
   * [Manual de migración](integration-admin/feature-summary/migration-manual.md)
   * [Activador de cancelación/actualización de ALM-Workfront](integration-admin/feature-summary/alm-workfront-cancellation.md)

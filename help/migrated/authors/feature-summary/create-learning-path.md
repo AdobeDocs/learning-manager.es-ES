@@ -3,7 +3,7 @@ description: Aprenda cómo los autores crean una ruta de aprendizaje en la aplic
 jcr-language: en_us
 title: IU de creación de LP
 exl-id: 5b957eb9-c1ed-4d9a-adee-a886f96977dc
-source-git-commit: 50de25139d7095c930f785bcb8fb6ac2c0b68774
+source-git-commit: bd2dd26307914a7e3317c8e8ba859a8a3d40503d
 workflow-type: tm+mt
 source-wordcount: '581'
 ht-degree: 0%
@@ -38,7 +38,7 @@ Un autor puede crear una ruta de aprendizaje que consuman los alumnos. Para crea
 
    >[!NOTE]
    >
-   > En cualquier momento antes de guardar, puedes agregar un nuevo idioma seleccionando la pestaña **Agregar nuevo idioma**, seleccionando un idioma de la lista y, a continuación, seleccionando **Guardar**. El idioma predeterminado es el inglés.
+   >En cualquier momento antes de guardar, puedes agregar un nuevo idioma seleccionando la pestaña **Agregar nuevo idioma**, seleccionando un idioma de la lista y, a continuación, seleccionando **Guardar**. El idioma predeterminado es el inglés.
 
    ![](assets/lp_auth2.png)
 

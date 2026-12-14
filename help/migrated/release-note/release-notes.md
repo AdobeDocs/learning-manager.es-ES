@@ -7,9 +7,9 @@ exl-id: ae9251b6-5326-42c2-881e-2ab3393d9e17
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: 20a0924f2fb9abe907806aae75fc4da118c33c84
+source-git-commit: 3c6d3dec8801036d695bd80f9d862fbc79213b65
 workflow-type: tm+mt
-source-wordcount: '40487'
+source-wordcount: '40498'
 ht-degree: 55%
 ---
 # Notas de la versión de Adobe Learning Manager
@@ -161,9 +161,9 @@ Clasificación de relevancia en la búsqueda del catálogo de administrador: **L
 
 **Interfaz de Live Hub localizada y reproductor de grabación**: Live Hub ahora muestra su interfaz en el idioma seleccionado para Adobe Learning Manager, y admite los mismos 18 idiomas. El reproductor de grabación se localiza según el idioma del curso.
 
-**Información de insignia para cursos y rutas de aprendizaje:** Cuando los autores agregan un curso o una ruta de aprendizaje, la ventana muestra los cursos y rutas de aprendizaje existentes con información de insignia, estado de publicación y formato del curso.
+**Información de mosaico para cursos y rutas de aprendizaje:** Cuando los autores agregan un curso o una ruta de aprendizaje, la ventana muestra una lista de los cursos y rutas de aprendizaje existentes con información de mosaico, estado de publicación y formato del curso, como personalizado, virtual, de clase o mixto.
 
-[Más información](/help/migrated/authors/feature-summary/create-learning-path.md)
+[Más información](/help/migrated/authors/feature-summary/create-learning-path.md) Consulte el paso 24.
 
 **URL de página no registrada para perfiles de registro automático:** Cada perfil de registro automático puede tener su propia URL de menú de uso compartido no registrado, integrada en Experience Builder. Los usuarios que seleccionen **Registrarse** en esa dirección URL se agregarán al perfil al que pertenece.
 
