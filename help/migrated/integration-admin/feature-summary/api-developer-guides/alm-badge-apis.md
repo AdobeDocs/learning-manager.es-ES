@@ -776,7 +776,7 @@ Curso / programa de aprendizaje / certificación, relevante cuando la insignia `
 
 >[!NOTE]
 >
->loType` can be `jobAid` elsewhere in the ALM API, but this guide covers badges earned through `course`, `learningProgram`, or `certification` only. The per-learning-object badge endpoint (Endpoint 5) rejects `jobAid` ID.
+>loType` can be `jobAid` elsewhere in the ALM API, but this guide covers badges earned through `course`, `learningProgram`, or `certification` only. The per-learning-object badge endpoint (Endpoint 5) rejects `jobAid&grave; ID.
 
 ## Extremo 1: GET/insignias
 

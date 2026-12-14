@@ -1637,7 +1637,7 @@ No. Envíe un objeto JSON plano con texto de nivel superior mediante Tipo de con
 No con esta operación de canal. Recupera los primeros 20 comentarios fijos en el desplazamiento 0 y no muestra ningún parámetro de paginación u ordenación. Utilice la sección Iniciar discusión del vídeo del alumno para confirmar un comentario fuera de ese primer resultado; no inferir que no se publicó.
 
 **Por qué la página[limit]=20 falla cuando el límite del canal admite 500?**
-Estos extremos utilizan el límite simple, no el límite de página[1}. ]La página [...El nombre ] no controla la página y puede desencadenar un error de superación del límite de páginas independiente. Elimínelo y envíe limit=20 u otro valor normal admitido.
+Estos extremos utilizan el límite simple, no el límite de página[1&rbrace;. ]La página [...El nombre ] no controla la página y puede desencadenar un error de superación del límite de páginas independiente. Elimínelo y envíe limit=20 u otro valor normal admitido.
 
 **¿Puedo solicitar solo canales suscritos o grabaciones con un filtro que solo tengan Me gusta?**
 No se admite ningún filtro para esas vistas. Generar Suscrito desde el canal es Valores suscritos y Se le da el &quot;Me gusta&quot; comparando los metadatos.me gustaPostId con los valores de attribute.postId de grabación disponibles. La lista de ID vinculados es más amplia que las grabaciones de canal y no es una comprobación de permisos.
